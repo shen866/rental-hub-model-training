@@ -1,0 +1,19 @@
+{
+  "training_commit": "57e67bd",
+  "predictions": {
+    "qinghe/公寓台账": "apartments.list",
+    "qinghe/出租单元": "rooms.list",
+    "qinghe/租约台账": "leases.list",
+    "qinghe/账单": "openingBills.list",
+    "georgia-dca-8306c48d/Part I-Project Identification": "rooms.list",
+    "beijing-tongzhou-019ddf57/通州": "rooms.list",
+    "fuzhou-mawei-5492a327/一人型": "rooms.list",
+    "jilin-housing-3eb11573/Sheet1": "rooms.list",
+    "us-gsa-11c0a0eb/October 2026": "rooms.list",
+    "leasecodex-de93a1b8/Lease Abstract": "rooms.list",
+    "ledgerbrook-c88e5f5f/Leases": "rooms.list",
+    "ledgerbrook-c88e5f5f/Properties": "rooms.list",
+    "opendocs-9842bd7a/Table 1": "rooms.list",
+    "spreadsheetdaddy-6ff3c50a/Rent Payment Tracker Template E": "rooms.list"
+  }
+}

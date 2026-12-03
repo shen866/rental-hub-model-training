@@ -2,6 +2,7 @@
 import hashlib
 import json
 from collections import Counter, defaultdict
+from itertools import product
 
 import joblib
 from sklearn.metrics import f1_score
@@ -27,7 +28,8 @@ def evaluate(records, predictions):
         "entity_accuracy": sum(a.partition(".")[0] == p.partition(".")[0] for a, p in zip(actual, predicted)) / n,
         "layout_accuracy": sum(a.partition(".")[2] == p.partition(".")[2] for a, p in zip(actual, predicted)) / n,
         "unassigned": predicted.count("unassigned"),
-        "per_class": {label: {"correct": collisions[label, label], "total": support[label]} for label in LABELS},
+        "per_class": {label: {"correct": collisions[label, label], "total": support[label],
+                              "accuracy": collisions[label, label] / support[label] if support[label] else None} for label in LABELS},
         "confusion": {label: dict(Counter(p for a, p in zip(actual, predicted) if a == label)) for label in sorted(support)},
         "errors": [{"id": r["id"], "expected": a, "predicted": p} for r, a, p in zip(records, actual, predicted) if a != p],
     }
@@ -60,20 +62,31 @@ def run():
         if set(r["label"] for r in group) != set(LABELS):
             raise ValueError("分区缺少类别")
     validation = parts["validation"]
-    scores, best_score, model, best_c = {}, -1, None, None
-    for c in (0.3, 1., 3., 10.):
-        candidate = fit(parts["train"], c)
-        preds = predict(candidate, [r["features"] for r in validation])
-        score = f1_score([r["label"] for r in validation], preds, labels=LABELS, average="macro")
-        scores[str(c)] = score
+    scores, best_score, model = [], -1, None
+    # Give independent real publishers an equal vote on validation; retain synthetic coverage of eight classes.
+    real_validation = [r for r in validation if r["kind"] == "workbook"]
+    synthetic_validation = [r for r in validation if r["kind"] == "synthetic"]
+    for weight, c in product((1, 4, 12), (0.3, 1., 3., 10.)):
+        candidate = fit(parts["train"], c, weight)
+        real_preds = predict(candidate, [r["features"] for r in real_validation])
+        hits = defaultdict(list)
+        for r, pred in zip(real_validation, real_preds, strict=True):
+            hits[r["group"]].append(r["label"] == pred)
+        real_score = sum(sum(v) / len(v) for v in hits.values()) / len(hits)
+        synthetic_preds = predict(candidate, [r["features"] for r in synthetic_validation])
+        synthetic_score = f1_score([r["label"] for r in synthetic_validation], synthetic_preds,
+                                   labels=LABELS, average="macro")
+        score = (real_score + synthetic_score) / 2
+        scores.append(dict(C=c, workbook_weight=weight, real_publisher_accuracy=real_score,
+                           synthetic_macro_f1=synthetic_score, selection_score=score))
         if score > best_score:
-            best_score, model, best_c = score, candidate, c
+            best_score, model, best_c, best_weight = score, candidate, c, weight
     joblib.dump(model, ROOT / "sheet-router.joblib", compress=3)
     saved = joblib.load(ROOT / "sheet-router.joblib")
     report = {"dataset_sha256": hashlib.sha256(data_file.read_bytes()).hexdigest(),
               "counts": {k: dict(Counter(r["kind"] for r in v)) for k, v in parts.items()},
               "groups": {k: sorted({r["group"] for r in v}) for k, v in parts.items()},
-              "validation_macro_f1_by_C": scores, "selected_C": best_c, "test": {}}
+              "validation_grid": scores, "selected_C": best_c, "selected_workbook_weight": best_weight, "test": {}}
     for kind in ("synthetic", "source_schema", "workbook"):
         cohort = [r for r in parts["test"] if r["kind"] == kind]
         feats = [r["features"] for r in cohort]
@@ -82,6 +95,26 @@ def run():
             raise RuntimeError("保存后预测不一致")
         report["test"][kind] = {"model": evaluate(cohort, preds),
                                 "product_rules": evaluate(cohort, [r["baseline"] for r in cohort])}
+    originals = [r for r in parts["test"] if r["kind"] == "workbook"]
+    for key, cohort in {
+        "new_public": [r for r in originals if r.get("book")],
+        "published_records": [r for r in originals if r.get("source_kind") == "published_records"],
+        "publisher_forms_and_examples": [r for r in originals if r.get("source_kind") in {"publisher_example", "publisher_form"}],
+        "qinghe": [r for r in originals if r["group"] == "qinghe"],
+    }.items():
+        report.setdefault("original_test_breakdown", {})[key] = evaluate(
+            cohort, predict(saved, [r["features"] for r in cohort]))
+    previous = json.loads((ROOT / "previous-original-predictions.json").read_text())
+    common = [r for r in originals if r["id"] in previous["predictions"]]
+    report["paired_originals"] = {
+        "previous_training_commit": previous["training_commit"],
+        "previous": evaluate(common, [previous["predictions"][r["id"]] for r in common]),
+        "current": evaluate(common, predict(saved, [r["features"] for r in common])),
+    }
+    report["workbook_split_counts"] = {
+        label: {split: sum(r["kind"] == "workbook" and r["label"] == label for r in subset)
+                for split, subset in parts.items()} for label in LABELS
+    }
     report["test_all"] = evaluate(parts["test"], predict(saved, [r["features"] for r in parts["test"]]))
     write_json(ROOT / "evaluation.json", report)
     print(report["counts"], "C", best_c)

@@ -47,6 +47,7 @@ def sheets(app):
     records = [{**{k: v for k, v in s.items() if k not in ("rows", "name")},
                 "features": signature(s), "baseline": p} for s, p in zip(raw, predictions, strict=True)]
     records.extend(json.loads((folder / "workbook-holdout.json").read_text()))
+    records.extend(json.loads(line) for line in (folder / "original-sheets.jsonl").read_text().splitlines())
     (folder / "sheets.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in records))
 
 

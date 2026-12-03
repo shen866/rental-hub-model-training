@@ -1,0 +1,480 @@
+[
+  {
+    "id": "california-hcd-50d83ebd",
+    "group": "california-hcd",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.hcd.ca.gov/funding/home-project-activities",
+    "url": "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/home/home-2025-nofa-multifamily-application-workbook.xlsm",
+    "title": "Download",
+    "sha256": "50d83ebd78a909ce9fc446a6807b533785a320fa962e5f3c6fe2a663e5add1cb",
+    "label_basis": "单个多户出租住房项目，分区填写项目地址、项目描述和住房信息。",
+    "sheets": [
+      {
+        "name": "Project Overview",
+        "label": "apartments.detail"
+      }
+    ]
+  },
+  {
+    "id": "texas-tdhca-dea9ed93",
+    "group": "texas-tdhca",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.tdhca.texas.gov/apply-funds",
+    "url": "https://www.tdhca.texas.gov/sites/default/files/multifamily/docs/26-MFUniformApp-2026-4-1.xlsx",
+    "title": "Uniform Application 2026",
+    "sha256": "dea9ed93effe6d6038f01f502f374adf2cf2b99aab5d1048bfba1f564ca71ea7",
+    "label_basis": "一个项目。封面按地址和项目类型填写，场址表再按地址、普查区与地块条件分区填写。",
+    "sheets": [
+      {
+        "name": "1. App. Cover",
+        "label": "apartments.detail"
+      },
+      {
+        "name": "7. Site Info Part I",
+        "label": "apartments.detail"
+      }
+    ]
+  },
+  {
+    "id": "texas-tdhca-913872fa",
+    "group": "texas-tdhca",
+    "split": "train",
+    "source_kind": "published_records",
+    "language": "en",
+    "page": "https://www.tdhca.texas.gov/apply-funds",
+    "url": "https://www.tdhca.texas.gov/sites/default/files/multifamily/docs/HTCPropertyInventory.xlsx",
+    "title": "HTC Property Inventory",
+    "sha256": "913872faa2a5be571280d6bb6752b38c58983f26ddbc2e4f6b6bd5332f640599",
+    "label_basis": "每行一个住房开发项目，按项目编号、地址、房源规模归档。城市排序副本剔除。",
+    "sheets": [
+      {
+        "name": "PropInventory",
+        "label": "apartments.list"
+      }
+    ]
+  },
+  {
+    "id": "ohio-hfa-71a1176c",
+    "group": "ohio-hfa",
+    "split": "validation",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://ohiohome.org/ppd/4percent-htc.aspx",
+    "url": "https://ohiohome.org/ppd/documents/2025-4-AHFA.xlsx",
+    "title": "2025 4% Affordable Housing Funding Application",
+    "sha256": "71a1176ce18f35ccf4bbf681778aaec9c0c60d23b34a149b632f21823137c544",
+    "label_basis": "一个出租住房项目的基本资料、项目概况和地理位置分区。",
+    "sheets": [
+      {
+        "name": "Summary",
+        "label": "apartments.detail"
+      }
+    ]
+  },
+  {
+    "id": "georgia-dca-8306c48d",
+    "group": "georgia-dca",
+    "split": "test",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://dca.georgia.gov/2025-housing-tax-credit-application",
+    "url": "https://dca.georgia.gov/media/91316/download",
+    "title": "2025 Excel Core Application",
+    "sha256": "8306c48d16247df44ecd62898a538f5bcd6c99bcd80872920facd019dd1e7bb7",
+    "label_basis": "一个项目的身份、申报主体、地址和房源基本情况分区。",
+    "sheets": [
+      {
+        "name": "Part I-Project Identification",
+        "label": "apartments.detail"
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-guangming-5144c2c8",
+    "group": "shenzhen-guangming",
+    "split": "train",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://www.szgm.gov.cn/szgm/132104/132203/132385/content/post_12201043.html",
+    "url": "https://www.szgm.gov.cn/attachment/1/1586/1586849/12201043.xlsx",
+    "title": "附件1：明皓府房源信息表.xlsx",
+    "sha256": "5144c2c8ad28a35ed298a91a2bd95ad9110e6f61529b97e964de5c2b2f95c8c2",
+    "label_basis": "一个房号一行，有楼栋、户型和面积。",
+    "sheets": [
+      {
+        "name": "明皓府",
+        "label": "rooms.list"
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-guangming-77efdc09",
+    "group": "shenzhen-guangming",
+    "split": "train",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://www.szgm.gov.cn/szgm/132104/132203/132385/content/post_12201043.html",
+    "url": "https://www.szgm.gov.cn/attachment/1/1587/1587069/12201043.xlsx",
+    "title": "附件14：各项目配套设施情况.xlsx",
+    "sha256": "77efdc094f983503f69ccb035379bd63b934222e8ece2e3ff5b47932f421b7a8",
+    "label_basis": "每行一个保障性租赁住房项目及其配套设施。",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "label": "apartments.list"
+      }
+    ]
+  },
+  {
+    "id": "tianjin-housing-94542a52",
+    "group": "tianjin-housing",
+    "split": "train",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://job.tju.edu.cn/news/content/id/2451.html",
+    "url": "https://job.tju.edu.cn/Uploads/file/20240531/1717137293542301.xlsx",
+    "title": "3.附件2.天津市已运营保障性租赁住房项目信息表.xlsx",
+    "sha256": "94542a529024a045788de0c07edac0f45b1c4a120cd68cf2c797db4723d0fdd5",
+    "label_basis": "已运营保障性租赁住房项目一行一个，含坐落、面积与联系方式。",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "label": "apartments.list"
+      }
+    ]
+  },
+  {
+    "id": "beijing-tongzhou-019ddf57",
+    "group": "beijing-tongzhou",
+    "split": "test",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://www.bjtzh.gov.cn/bjtz/zwgk/tzgg/2026093010483873893/index.shtml",
+    "url": "https://www.bjtzh.gov.cn/bjtz/zwgk/tzgg/2026093010483873893/2026093010453155993.xlsx",
+    "title": "1.通州区具有保障房资格的家庭配租房源信息表.xlsx",
+    "sha256": "019ddf57b0d37ac197f2b79b36a18962d6d1e7f07a4cc3887def4e707c6e5a91",
+    "label_basis": "每个项目列出产权单位、位置、租金标准和各户型可配租数量。",
+    "sheets": [
+      {
+        "name": "通州",
+        "label": "apartments.list"
+      }
+    ]
+  },
+  {
+    "id": "fuzhou-mawei-5492a327",
+    "group": "fuzhou-mawei",
+    "split": "test",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/zf/bzxzf/ggzpzf/202509/t20250919_5080519.htm",
+    "url": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/zf/bzxzf/ggzpzf/202509/P020250919550211674448.xlsx",
+    "title": "马尾区2025年第三次配租房源明细表.xlsx",
+    "sha256": "5492a3276928982c241924d6ca6d676db2b217a16279355a55ca8995e4724152",
+    "label_basis": "按房号逐套列出可配租房源，只取一张，避免重复计入其他户型的同构表。",
+    "sheets": [
+      {
+        "name": "一人型",
+        "label": "rooms.list"
+      }
+    ]
+  },
+  {
+    "id": "lichuan-housing-bd76763b",
+    "group": "lichuan-housing",
+    "split": "validation",
+    "source_kind": "published_records",
+    "language": "zh",
+    "page": "https://www.jxlcx.gov.cn/art/2026/11/17/art_2346_4492100.html",
+    "url": "https://www.jxlcx.gov.cn/module/download/downfile.jsp?classid=0&filename=f92992b8efaa4f079804e4534b89a100.xls",
+    "title": "摇号房源明细表（261116）.xls",
+    "sha256": "bd76763b8d10a25fae8afedbf13fcda9a611d4b67778c1cf2b71531f56dfa4dc",
+    "label_basis": "每行一个腾退房源和具体房号、面积、房型。",
+    "sheets": [
+      {
+        "name": "2026年摇号房源",
+        "label": "rooms.list"
+      }
+    ]
+  },
+  {
+    "id": "jilin-housing-3eb11573",
+    "group": "jilin-housing",
+    "split": "test",
+    "source_kind": "publisher_form",
+    "language": "zh",
+    "page": "https://xxgk.jlcity.gov.cn/gzbm/fcj_1/xbgkml/202404/t20240417_1202042.html",
+    "url": "https://xxgk.jlcity.gov.cn/gzbm/fcj_1/xbgkml/202404/P020240417496525614939.xls",
+    "title": "公租房入户查验表.xls",
+    "sha256": "3eb1157382e19d0737129e9e3447b87d7df47b3de6c12f677f56a2d66579a079",
+    "label_basis": "对一套公租房按房源编号和位置逐项查验，查验项目是该房间的子项。",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "label": "rooms.detail"
+      }
+    ]
+  },
+  {
+    "id": "japan-vacant-unit-register-a86e017f",
+    "group": "japan-vacant-unit-register",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "ja",
+    "page": "https://www.city.chuo.yamanashi.jp/Chuo_Life/14477.html",
+    "url": "https://www.city.chuo.yamanashi.jp/material/files/group/27/58b4d0303b724.xlsx",
+    "title": "様式第2号(Excelブック:19.3KB)",
+    "sha256": "a86e017fb0534e431f2ba20c7c8299ca671a66f7ba07a1e13f9a33b97fa71790",
+    "label_basis": "一个可独立租售的住宅单元，逐项填所有者、地址和房屋现状。",
+    "sheets": [
+      {
+        "name": "（様式第２号）登録カード",
+        "label": "rooms.detail"
+      }
+    ]
+  },
+  {
+    "id": "hongkong-ird-8747c4db",
+    "group": "hongkong-ird",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.ird.gov.hk/chs/tax/bulkta.htm",
+    "url": "https://www.ird.gov.hk/chs/ese/sdo/estamp/Stamping_of_Tenancy_Agreement_Template.zip",
+    "member": "Stamping of Tenancy Agreement V4.0.xls",
+    "title": "Stamping of Tenancy Agreement V4.0.xls",
+    "sha256": "8747c4dbd78695ff750117f187309d0e0c23b36045b72ef2930f5fad07d27ba0",
+    "label_basis": "批量租约申报，横向每列一份租约；通用设置页排除。",
+    "sheets": [
+      {
+        "name": "Stamping Details",
+        "label": "leases.list"
+      }
+    ]
+  },
+  {
+    "id": "taiwan-moi-7dfe3ec8",
+    "group": "taiwan-moi",
+    "split": "train",
+    "source_kind": "published_records",
+    "language": "zh-Hant",
+    "page": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+    "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=114S4&type=zip&fileName=lvr_landxls.zip",
+    "member": "a_lvr_land_c.xls",
+    "title": "a_lvr_land_c.xls",
+    "sha256": "7dfe3ec8073c33044d610c256f9b6c1a2cc8cbd01f808c2e3602624dd9b15635",
+    "label_basis": "不动产租赁成交纪录，每行一笔租赁；土地、房屋构件和停车位明细排除。",
+    "sheets": [
+      {
+        "name": "不動產租賃",
+        "label": "leases.list"
+      }
+    ]
+  },
+  {
+    "id": "us-gsa-11c0a0eb",
+    "group": "us-gsa",
+    "split": "test",
+    "source_kind": "published_records",
+    "language": "en",
+    "page": "https://www.gsa.gov/real-estate/realty-and-lease-acquisition",
+    "url": "https://www.gsa.gov/system/files/October-2026-External.xlsx",
+    "title": "October 2026 External File Inventory [XLSX - 1 MB]",
+    "sha256": "11c0a0eb92fbf25c6af0e63beba9f16e6deb696a52732f05b411788b5cbbd431",
+    "label_basis": "已发生的不动产租约，每行一个租约编号，包含商业物业。",
+    "sheets": [
+      {
+        "name": "October 2026",
+        "label": "leases.list"
+      }
+    ]
+  },
+  {
+    "id": "charge-recoveries-0695f268",
+    "group": "charge-recoveries",
+    "split": "train",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://chargerecoveries.com/lease-abstract-template",
+    "url": "https://chargerecoveries.com/lease-abstract-template.xlsx",
+    "title": "Download the Excel version (.xlsx)",
+    "sha256": "0695f268f749c52279754de5d3bd4bfcfc1e162866e580508a1ead786b251d1f",
+    "label_basis": "发布方填入示例的一份商业租约摘要，含合同主体、租期和租金条件。",
+    "sheets": [
+      {
+        "name": "Abstract",
+        "label": "leases.detail"
+      }
+    ]
+  },
+  {
+    "id": "leasegpt-89f37b09",
+    "group": "leasegpt",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.leasegpt.io/lease-abstract-template",
+    "url": "https://www.leasegpt.io/lease-abstract-template.xlsx",
+    "title": "Download Excel template",
+    "sha256": "89f37b0915c8173af7337b6e0b591746a02a73faf6e93afa293ebcad90a8a670",
+    "label_basis": "单份商业租约的分区摘要，含签约人、面积、租金与起止日。",
+    "sheets": [
+      {
+        "name": "Lease Abstract",
+        "label": "leases.detail"
+      }
+    ]
+  },
+  {
+    "id": "leasecodex-de93a1b8",
+    "group": "leasecodex",
+    "split": "test",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://leasecodex.com/lease-abstract-template/",
+    "url": "https://leasecodex.com/LeaseCodex_Lease_Abstract_Template.xlsx",
+    "title": "Download the template (.xlsx)",
+    "sha256": "de93a1b898dc322eeca864e2d3be8ca39060ea9a57097a70f1e53534885f309f",
+    "label_basis": "单份租约的主体、租金和时间条款；示例值以原表为准。",
+    "sheets": [
+      {
+        "name": "Lease Abstract",
+        "label": "leases.detail"
+      }
+    ]
+  },
+  {
+    "id": "smartsheet-d2cac161",
+    "group": "smartsheet",
+    "split": "validation",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.smartsheet.com/free-property-management-templates",
+    "url": "https://www.smartsheet.com/sites/default/files/IC-Property-Management-Lease-Extension-Form-Template.xlsx",
+    "title": "Excel",
+    "sha256": "d2cac161576d1a34a27c5852e972ad59e52a2c893cb621eb7ef76dc8f0171224",
+    "label_basis": "一份续约协议，填写房东、租户、原合同和续租期限。",
+    "sheets": [
+      {
+        "name": "Lease Extension Form",
+        "label": "leases.detail"
+      }
+    ]
+  },
+  {
+    "id": "ledgerbrook-c88e5f5f",
+    "group": "ledgerbrook",
+    "split": "test",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://ledgerbrook.com/templates/rent-ledger-template/",
+    "url": "https://ledgerbrook.com/downloads/templates/ledgerbrook-rent-ledger-template-sample.xlsx",
+    "title": "or with sample data",
+    "sha256": "c88e5f5f8db1dc7aa7de2afd3ec0d69f9d3433ef20be5d0c9df6096376d6d51b",
+    "label_basis": "Leases 逐份登记租约；Properties 逐个登记物业。计租计划与收付流水排除。",
+    "sheets": [
+      {
+        "name": "Leases",
+        "label": "leases.list"
+      },
+      {
+        "name": "Properties",
+        "label": "apartments.list"
+      }
+    ]
+  },
+  {
+    "id": "plainsheet-3a4ffef0",
+    "group": "plainsheet",
+    "split": "train",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://plainsheetstudio.com/landlords/templates/free-rent-ledger-template/",
+    "url": "https://plainsheetstudio.com/landlords/templates/free-rent-ledger-template/Free-Rent-Ledger-EXAMPLE.xlsx",
+    "title": "Download the filled-in example",
+    "sha256": "3a4ffef0efdd0bf42fe16057c9f0151d47a16d7a85ad72d8b2019ceef07f8bd9",
+    "label_basis": "每行一名入住租户对应的租住单元、月租、起止日期与交租日。",
+    "sheets": [
+      {
+        "name": "Tenants",
+        "label": "leases.list"
+      }
+    ]
+  },
+  {
+    "id": "opendocs-9842bd7a",
+    "group": "opendocs",
+    "split": "test",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://opendocs.com/invoice-templates/rent/",
+    "url": "https://opendocs.com/wp-content/uploads/2019/10/Rent-Invoice-Template.xlsx",
+    "title": "Excel",
+    "sha256": "9842bd7a2d223cdfaf7bff2d3bb3ccdbcb79a17fbee624a1465b42da39a7cf12",
+    "label_basis": "一张房租发票，对应一次开账，含开票日、付费对象和金额。",
+    "sheets": [
+      {
+        "name": "Table 1",
+        "label": "openingBills.detail"
+      }
+    ]
+  },
+  {
+    "id": "apollos-templates-261d3e47",
+    "group": "apollos-templates",
+    "split": "train",
+    "source_kind": "publisher_form",
+    "language": "en",
+    "page": "https://www.apollostemplates.com/invoices/rent/",
+    "url": "https://www.apollostemplates.com/microsoft-templates/invoice-templates/rent-invoice.xlsx",
+    "title": "Excel",
+    "sha256": "261d3e47ea01aa83a19af07d030f43e9003397d44f21e7e5c4241e145a8bc6a5",
+    "label_basis": "一张房租账单，含房东、账期、收费明细和本次应付额。",
+    "sheets": [
+      {
+        "name": "Rent Invoice",
+        "label": "openingBills.detail"
+      }
+    ]
+  },
+  {
+    "id": "kitasewa-116b46c2",
+    "group": "kitasewa",
+    "split": "train",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://www.kitasewa.com/templates/rent-payment-record-template/",
+    "url": "https://www.kitasewa.com/downloads/kitasewa-rent-payment-record-template.xlsx",
+    "title": "Download XLSX Template",
+    "sha256": "116b46c27f4dfdb4fc2d7528593694ebdb64a89fd38e24d8d24aca38279bab67",
+    "label_basis": "按月记应收、实收、待收和到期日；同一工作簿的空白版排除。",
+    "sheets": [
+      {
+        "name": "Filled Example",
+        "label": "openingBills.list"
+      }
+    ]
+  },
+  {
+    "id": "spreadsheetdaddy-6ff3c50a",
+    "group": "spreadsheetdaddy",
+    "split": "test",
+    "source_kind": "publisher_example",
+    "language": "en",
+    "page": "https://spreadsheetdaddy.com/templates/rent-payment-tracker",
+    "url": "https://spreadsheetdaddy.com/wp-content/uploads/2026/09/Rent-Payment-Tracker-Template.xlsx",
+    "title": "Download to Microsoft Excel",
+    "sha256": "6ff3c50abd67524d8ad3817c9e68317e270fe04c68c58cf29420dab8544667d0",
+    "label_basis": "一行一期租金账单，含到期日、应收、实收和余额；空白副本排除。",
+    "sheets": [
+      {
+        "name": "Rent Payment Tracker Template E",
+        "label": "openingBills.list"
+      }
+    ]
+  }
+]

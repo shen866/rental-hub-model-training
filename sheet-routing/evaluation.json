@@ -1,89 +1,204 @@
 {
-  "dataset_sha256": "8ee131179a64ebe121c8e3480a5c34c639d28c9d623c9b208355005332b6b2a0",
+  "dataset_sha256": "52a2c5d5debe39a52d958585b3765e33f0698c102eabb38f2924cac9ca0d393e",
   "counts": {
     "train": {
       "synthetic": 384,
-      "source_schema": 4
+      "source_schema": 4,
+      "workbook": 15
     },
     "validation": {
-      "synthetic": 96
+      "synthetic": 96,
+      "workbook": 3
     },
     "test": {
       "synthetic": 144,
       "source_schema": 4,
-      "workbook": 4
+      "workbook": 14
     }
   },
   "groups": {
     "train": [
+      "apollos-templates",
       "branch-ledger",
+      "california-hcd",
+      "charge-recoveries",
       "handover",
+      "hongkong-ird",
       "inventory",
+      "japan-vacant-unit-register",
+      "kitasewa",
+      "leasegpt",
       "openleaseops",
       "operator-register",
-      "techfunway"
+      "plainsheet",
+      "shenzhen-guangming",
+      "taiwan-moi",
+      "techfunway",
+      "texas-tdhca",
+      "tianjin-housing"
     ],
     "validation": [
+      "lichuan-housing",
       "manager-notebook",
-      "settlement-register"
+      "ohio-hfa",
+      "settlement-register",
+      "smartsheet"
     ],
     "test": [
       "agency-record",
+      "beijing-tongzhou",
       "district-transfer",
+      "fuzhou-mawei",
+      "georgia-dca",
+      "jilin-housing",
+      "leasecodex",
+      "ledgerbrook",
       "lookhome",
       "monthly-handoff",
-      "qinghe"
+      "opendocs",
+      "qinghe",
+      "spreadsheetdaddy",
+      "us-gsa"
     ]
   },
-  "validation_macro_f1_by_C": {
-    "0.3": 0.8723276723276723,
-    "1.0": 0.8622747622747622,
-    "3.0": 0.9059405087665957,
-    "10.0": 0.916520979020979
-  },
+  "validation_grid": [
+    {
+      "C": 0.3,
+      "workbook_weight": 1,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8622747622747622,
+      "selection_score": 0.7644707144707144
+    },
+    {
+      "C": 1.0,
+      "workbook_weight": 1,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8622747622747622,
+      "selection_score": 0.7644707144707144
+    },
+    {
+      "C": 3.0,
+      "workbook_weight": 1,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.86242044992045,
+      "selection_score": 0.7645435582935582
+    },
+    {
+      "C": 10.0,
+      "workbook_weight": 1,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8956151819195297,
+      "selection_score": 0.7811409242930982
+    },
+    {
+      "C": 0.3,
+      "workbook_weight": 4,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8622747622747622,
+      "selection_score": 0.7644707144707144
+    },
+    {
+      "C": 1.0,
+      "workbook_weight": 4,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8622747622747622,
+      "selection_score": 0.7644707144707144
+    },
+    {
+      "C": 3.0,
+      "workbook_weight": 4,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.86242044992045,
+      "selection_score": 0.7645435582935582
+    },
+    {
+      "C": 10.0,
+      "workbook_weight": 4,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8956151819195297,
+      "selection_score": 0.7811409242930982
+    },
+    {
+      "C": 0.3,
+      "workbook_weight": 12,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8622747622747622,
+      "selection_score": 0.7644707144707144
+    },
+    {
+      "C": 1.0,
+      "workbook_weight": 12,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8415871165871166,
+      "selection_score": 0.7541268916268916
+    },
+    {
+      "C": 3.0,
+      "workbook_weight": 12,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8417328042328043,
+      "selection_score": 0.7541997354497354
+    },
+    {
+      "C": 10.0,
+      "workbook_weight": 12,
+      "real_publisher_accuracy": 0.6666666666666666,
+      "synthetic_macro_f1": 0.8747456167021385,
+      "selection_score": 0.7707061416844025
+    }
+  ],
   "selected_C": 10.0,
+  "selected_workbook_weight": 1,
   "test": {
     "synthetic": {
       "model": {
         "sheets": 144,
-        "correct": 124,
-        "accuracy": 0.8611111111111112,
-        "macro_f1_present_classes": 0.8565207830353385,
+        "correct": 122,
+        "accuracy": 0.8472222222222222,
+        "macro_f1_present_classes": 0.8430447538519545,
         "entity_accuracy": 0.9305555555555556,
-        "layout_accuracy": 0.9166666666666666,
+        "layout_accuracy": 0.9027777777777778,
         "unassigned": 0,
         "per_class": {
           "apartments.detail": {
             "correct": 17,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.9444444444444444
           },
           "apartments.list": {
-            "correct": 15,
-            "total": 18
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
           },
           "rooms.detail": {
-            "correct": 17,
-            "total": 18
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
           },
           "rooms.list": {
             "correct": 18,
-            "total": 18
+            "total": 18,
+            "accuracy": 1.0
           },
           "leases.detail": {
             "correct": 11,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.6111111111111112
           },
           "leases.list": {
             "correct": 12,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.6666666666666666
           },
           "openingBills.detail": {
-            "correct": 18,
-            "total": 18
+            "correct": 15,
+            "total": 18,
+            "accuracy": 0.8333333333333334
           },
           "openingBills.list": {
-            "correct": 16,
-            "total": 18
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
           }
         },
         "confusion": {
@@ -92,8 +207,8 @@
             "apartments.detail": 17
           },
           "apartments.list": {
-            "apartments.detail": 3,
-            "apartments.list": 15
+            "apartments.detail": 2,
+            "apartments.list": 16
           },
           "leases.detail": {
             "leases.detail": 11,
@@ -110,15 +225,16 @@
             "openingBills.list": 1
           },
           "openingBills.detail": {
-            "openingBills.detail": 18
+            "openingBills.detail": 15,
+            "openingBills.list": 3
           },
           "openingBills.list": {
-            "openingBills.detail": 2,
-            "openingBills.list": 16
+            "openingBills.list": 17,
+            "openingBills.detail": 1
           },
           "rooms.detail": {
-            "rooms.detail": 17,
-            "rooms.list": 1
+            "rooms.detail": 16,
+            "rooms.list": 2
           },
           "rooms.list": {
             "rooms.list": 18
@@ -136,6 +252,11 @@
             "predicted": "apartments.detail"
           },
           {
+            "id": "district-transfer/rooms.detail/5",
+            "expected": "rooms.detail",
+            "predicted": "rooms.list"
+          },
+          {
             "id": "district-transfer/leases.detail/1",
             "expected": "leases.detail",
             "predicted": "leases.list"
@@ -151,9 +272,9 @@
             "predicted": "apartments.detail"
           },
           {
-            "id": "district-transfer/openingBills.list/0",
-            "expected": "openingBills.list",
-            "predicted": "openingBills.detail"
+            "id": "district-transfer/openingBills.detail/1",
+            "expected": "openingBills.detail",
+            "predicted": "openingBills.list"
           },
           {
             "id": "agency-record/apartments.list/0",
@@ -181,9 +302,9 @@
             "predicted": "rooms.list"
           },
           {
-            "id": "monthly-handoff/apartments.list/0",
-            "expected": "apartments.list",
-            "predicted": "apartments.detail"
+            "id": "agency-record/openingBills.detail/1",
+            "expected": "openingBills.detail",
+            "predicted": "openingBills.list"
           },
           {
             "id": "monthly-handoff/leases.detail/0",
@@ -221,6 +342,11 @@
             "predicted": "rooms.list"
           },
           {
+            "id": "monthly-handoff/openingBills.detail/1",
+            "expected": "openingBills.detail",
+            "predicted": "openingBills.list"
+          },
+          {
             "id": "monthly-handoff/openingBills.list/0",
             "expected": "openingBills.list",
             "predicted": "openingBills.detail"
@@ -238,35 +364,43 @@
         "per_class": {
           "apartments.detail": {
             "correct": 0,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.0
           },
           "apartments.list": {
             "correct": 0,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.0
           },
           "rooms.detail": {
             "correct": 1,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.05555555555555555
           },
           "rooms.list": {
             "correct": 4,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.2222222222222222
           },
           "leases.detail": {
             "correct": 0,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.0
           },
           "leases.list": {
             "correct": 3,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.16666666666666666
           },
           "openingBills.detail": {
             "correct": 0,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.0
           },
           "openingBills.list": {
             "correct": 3,
-            "total": 18
+            "total": 18,
+            "accuracy": 0.16666666666666666
           }
         },
         "confusion": {
@@ -974,44 +1108,52 @@
     "source_schema": {
       "model": {
         "sheets": 4,
-        "correct": 4,
-        "accuracy": 1.0,
-        "macro_f1_present_classes": 1.0,
+        "correct": 3,
+        "accuracy": 0.75,
+        "macro_f1_present_classes": 0.6666666666666666,
         "entity_accuracy": 1.0,
-        "layout_accuracy": 1.0,
+        "layout_accuracy": 0.75,
         "unassigned": 0,
         "per_class": {
           "apartments.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "apartments.list": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "rooms.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "rooms.list": {
             "correct": 1,
-            "total": 1
+            "total": 1,
+            "accuracy": 1.0
           },
           "leases.detail": {
             "correct": 1,
-            "total": 1
+            "total": 1,
+            "accuracy": 1.0
           },
           "leases.list": {
-            "correct": 1,
-            "total": 1
+            "correct": 0,
+            "total": 1,
+            "accuracy": 0.0
           },
           "openingBills.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "openingBills.list": {
             "correct": 1,
-            "total": 1
+            "total": 1,
+            "accuracy": 1.0
           }
         },
         "confusion": {
@@ -1019,7 +1161,7 @@
             "leases.detail": 1
           },
           "leases.list": {
-            "leases.list": 1
+            "leases.detail": 1
           },
           "openingBills.list": {
             "openingBills.list": 1
@@ -1028,7 +1170,13 @@
             "rooms.list": 1
           }
         },
-        "errors": []
+        "errors": [
+          {
+            "id": "lookhome/合同清单",
+            "expected": "leases.list",
+            "predicted": "leases.detail"
+          }
+        ]
       },
       "product_rules": {
         "sheets": 4,
@@ -1041,35 +1189,43 @@
         "per_class": {
           "apartments.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "apartments.list": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "rooms.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "rooms.list": {
             "correct": 0,
-            "total": 1
+            "total": 1,
+            "accuracy": 0.0
           },
           "leases.detail": {
             "correct": 0,
-            "total": 1
+            "total": 1,
+            "accuracy": 0.0
           },
           "leases.list": {
             "correct": 1,
-            "total": 1
+            "total": 1,
+            "accuracy": 1.0
           },
           "openingBills.detail": {
             "correct": 0,
-            "total": 0
+            "total": 0,
+            "accuracy": null
           },
           "openingBills.list": {
             "correct": 0,
-            "total": 1
+            "total": 1,
+            "accuracy": 0.0
           }
         },
         "confusion": {
@@ -1107,208 +1263,938 @@
     },
     "workbook": {
       "model": {
-        "sheets": 4,
-        "correct": 3,
-        "accuracy": 0.75,
-        "macro_f1_present_classes": 0.75,
-        "entity_accuracy": 1.0,
-        "layout_accuracy": 0.75,
+        "sheets": 14,
+        "correct": 10,
+        "accuracy": 0.7142857142857143,
+        "macro_f1_present_classes": 0.6654761904761904,
+        "entity_accuracy": 0.7857142857142857,
+        "layout_accuracy": 0.8571428571428571,
         "unassigned": 0,
         "per_class": {
           "apartments.detail": {
-            "correct": 0,
-            "total": 1
+            "correct": 1,
+            "total": 2,
+            "accuracy": 0.5
           },
           "apartments.list": {
             "correct": 0,
-            "total": 0
+            "total": 2,
+            "accuracy": 0.0
           },
           "rooms.detail": {
             "correct": 0,
-            "total": 0
+            "total": 1,
+            "accuracy": 0.0
           },
           "rooms.list": {
-            "correct": 1,
-            "total": 1
+            "correct": 2,
+            "total": 2,
+            "accuracy": 1.0
           },
           "leases.detail": {
-            "correct": 0,
-            "total": 0
+            "correct": 1,
+            "total": 1,
+            "accuracy": 1.0
           },
           "leases.list": {
-            "correct": 1,
-            "total": 1
+            "correct": 3,
+            "total": 3,
+            "accuracy": 1.0
           },
           "openingBills.detail": {
-            "correct": 0,
-            "total": 0
+            "correct": 1,
+            "total": 1,
+            "accuracy": 1.0
           },
           "openingBills.list": {
-            "correct": 1,
-            "total": 1
+            "correct": 2,
+            "total": 2,
+            "accuracy": 1.0
           }
         },
         "confusion": {
           "apartments.detail": {
+            "apartments.detail": 1,
             "apartments.list": 1
           },
-          "leases.list": {
+          "apartments.list": {
+            "rooms.list": 1,
             "leases.list": 1
           },
+          "leases.detail": {
+            "leases.detail": 1
+          },
+          "leases.list": {
+            "leases.list": 3
+          },
+          "openingBills.detail": {
+            "openingBills.detail": 1
+          },
           "openingBills.list": {
-            "openingBills.list": 1
+            "openingBills.list": 2
+          },
+          "rooms.detail": {
+            "apartments.list": 1
           },
           "rooms.list": {
-            "rooms.list": 1
+            "rooms.list": 2
           }
         },
         "errors": [
           {
-            "id": "qinghe/公寓台账",
+            "id": "georgia-dca-8306c48d/Part I-Project Identification",
             "expected": "apartments.detail",
             "predicted": "apartments.list"
+          },
+          {
+            "id": "beijing-tongzhou-019ddf57/通州",
+            "expected": "apartments.list",
+            "predicted": "rooms.list"
+          },
+          {
+            "id": "jilin-housing-3eb11573/Sheet1",
+            "expected": "rooms.detail",
+            "predicted": "apartments.list"
+          },
+          {
+            "id": "ledgerbrook-c88e5f5f/Properties",
+            "expected": "apartments.list",
+            "predicted": "leases.list"
           }
         ]
       },
       "product_rules": {
-        "sheets": 4,
+        "sheets": 14,
         "correct": 4,
-        "accuracy": 1.0,
-        "macro_f1_present_classes": 1.0,
-        "entity_accuracy": 1.0,
-        "layout_accuracy": 1.0,
-        "unassigned": 0,
+        "accuracy": 0.2857142857142857,
+        "macro_f1_present_classes": 0.3125,
+        "entity_accuracy": 0.2857142857142857,
+        "layout_accuracy": 0.2857142857142857,
+        "unassigned": 10,
         "per_class": {
           "apartments.detail": {
             "correct": 1,
-            "total": 1
+            "total": 2,
+            "accuracy": 0.5
           },
           "apartments.list": {
             "correct": 0,
-            "total": 0
+            "total": 2,
+            "accuracy": 0.0
           },
           "rooms.detail": {
             "correct": 0,
-            "total": 0
+            "total": 1,
+            "accuracy": 0.0
           },
           "rooms.list": {
             "correct": 1,
-            "total": 1
+            "total": 2,
+            "accuracy": 0.5
           },
           "leases.detail": {
             "correct": 0,
-            "total": 0
+            "total": 1,
+            "accuracy": 0.0
           },
           "leases.list": {
             "correct": 1,
-            "total": 1
+            "total": 3,
+            "accuracy": 0.3333333333333333
           },
           "openingBills.detail": {
             "correct": 0,
-            "total": 0
+            "total": 1,
+            "accuracy": 0.0
           },
           "openingBills.list": {
             "correct": 1,
-            "total": 1
+            "total": 2,
+            "accuracy": 0.5
           }
         },
         "confusion": {
           "apartments.detail": {
-            "apartments.detail": 1
+            "apartments.detail": 1,
+            "unassigned": 1
+          },
+          "apartments.list": {
+            "unassigned": 2
+          },
+          "leases.detail": {
+            "unassigned": 1
           },
           "leases.list": {
-            "leases.list": 1
+            "leases.list": 1,
+            "unassigned": 2
+          },
+          "openingBills.detail": {
+            "unassigned": 1
           },
           "openingBills.list": {
-            "openingBills.list": 1
+            "openingBills.list": 1,
+            "unassigned": 1
+          },
+          "rooms.detail": {
+            "unassigned": 1
           },
           "rooms.list": {
-            "rooms.list": 1
+            "rooms.list": 1,
+            "unassigned": 1
           }
         },
-        "errors": []
+        "errors": [
+          {
+            "id": "georgia-dca-8306c48d/Part I-Project Identification",
+            "expected": "apartments.detail",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "beijing-tongzhou-019ddf57/通州",
+            "expected": "apartments.list",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "fuzhou-mawei-5492a327/一人型",
+            "expected": "rooms.list",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "jilin-housing-3eb11573/Sheet1",
+            "expected": "rooms.detail",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "us-gsa-11c0a0eb/October 2026",
+            "expected": "leases.list",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "leasecodex-de93a1b8/Lease Abstract",
+            "expected": "leases.detail",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "ledgerbrook-c88e5f5f/Leases",
+            "expected": "leases.list",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "ledgerbrook-c88e5f5f/Properties",
+            "expected": "apartments.list",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "opendocs-9842bd7a/Table 1",
+            "expected": "openingBills.detail",
+            "predicted": "unassigned"
+          },
+          {
+            "id": "spreadsheetdaddy-6ff3c50a/Rent Payment Tracker Template E",
+            "expected": "openingBills.list",
+            "predicted": "unassigned"
+          }
+        ]
       }
     }
   },
+  "original_test_breakdown": {
+    "new_public": {
+      "sheets": 10,
+      "correct": 6,
+      "accuracy": 0.6,
+      "macro_f1_present_classes": 0.5583333333333333,
+      "entity_accuracy": 0.7,
+      "layout_accuracy": 0.8,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.list": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "openingBills.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "confusion": {
+        "apartments.detail": {
+          "apartments.list": 1
+        },
+        "apartments.list": {
+          "rooms.list": 1,
+          "leases.list": 1
+        },
+        "leases.detail": {
+          "leases.detail": 1
+        },
+        "leases.list": {
+          "leases.list": 2
+        },
+        "openingBills.detail": {
+          "openingBills.detail": 1
+        },
+        "openingBills.list": {
+          "openingBills.list": 1
+        },
+        "rooms.detail": {
+          "apartments.list": 1
+        },
+        "rooms.list": {
+          "rooms.list": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "georgia-dca-8306c48d/Part I-Project Identification",
+          "expected": "apartments.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "beijing-tongzhou-019ddf57/通州",
+          "expected": "apartments.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "jilin-housing-3eb11573/Sheet1",
+          "expected": "rooms.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "ledgerbrook-c88e5f5f/Properties",
+          "expected": "apartments.list",
+          "predicted": "leases.list"
+        }
+      ]
+    },
+    "published_records": {
+      "sheets": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "macro_f1_present_classes": 0.5555555555555555,
+      "entity_accuracy": 0.6666666666666666,
+      "layout_accuracy": 1.0,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "rooms.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "leases.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "openingBills.list": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        }
+      },
+      "confusion": {
+        "apartments.list": {
+          "rooms.list": 1
+        },
+        "leases.list": {
+          "leases.list": 1
+        },
+        "rooms.list": {
+          "rooms.list": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "beijing-tongzhou-019ddf57/通州",
+          "expected": "apartments.list",
+          "predicted": "rooms.list"
+        }
+      ]
+    },
+    "publisher_forms_and_examples": {
+      "sheets": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714,
+      "macro_f1_present_classes": 0.5238095238095238,
+      "entity_accuracy": 0.7142857142857143,
+      "layout_accuracy": 0.7142857142857143,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.list": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "leases.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "confusion": {
+        "apartments.detail": {
+          "apartments.list": 1
+        },
+        "apartments.list": {
+          "leases.list": 1
+        },
+        "leases.detail": {
+          "leases.detail": 1
+        },
+        "leases.list": {
+          "leases.list": 1
+        },
+        "openingBills.detail": {
+          "openingBills.detail": 1
+        },
+        "openingBills.list": {
+          "openingBills.list": 1
+        },
+        "rooms.detail": {
+          "apartments.list": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "georgia-dca-8306c48d/Part I-Project Identification",
+          "expected": "apartments.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "jilin-housing-3eb11573/Sheet1",
+          "expected": "rooms.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "ledgerbrook-c88e5f5f/Properties",
+          "expected": "apartments.list",
+          "predicted": "leases.list"
+        }
+      ]
+    },
+    "qinghe": {
+      "sheets": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "macro_f1_present_classes": 1.0,
+      "entity_accuracy": 1.0,
+      "layout_accuracy": 1.0,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "rooms.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "leases.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.detail": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "openingBills.list": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "confusion": {
+        "apartments.detail": {
+          "apartments.detail": 1
+        },
+        "leases.list": {
+          "leases.list": 1
+        },
+        "openingBills.list": {
+          "openingBills.list": 1
+        },
+        "rooms.list": {
+          "rooms.list": 1
+        }
+      },
+      "errors": []
+    }
+  },
+  "paired_originals": {
+    "previous_training_commit": "57e67bd",
+    "previous": {
+      "sheets": 14,
+      "correct": 4,
+      "accuracy": 0.2857142857142857,
+      "macro_f1_present_classes": 0.1842948717948718,
+      "entity_accuracy": 0.42857142857142855,
+      "layout_accuracy": 0.6428571428571429,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.list": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "leases.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "leases.list": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333333333333333
+        },
+        "openingBills.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "openingBills.list": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        }
+      },
+      "confusion": {
+        "apartments.detail": {
+          "apartments.list": 1,
+          "rooms.list": 1
+        },
+        "apartments.list": {
+          "rooms.list": 2
+        },
+        "leases.detail": {
+          "rooms.list": 1
+        },
+        "leases.list": {
+          "leases.list": 1,
+          "rooms.list": 2
+        },
+        "openingBills.detail": {
+          "rooms.list": 1
+        },
+        "openingBills.list": {
+          "openingBills.list": 1,
+          "rooms.list": 1
+        },
+        "rooms.detail": {
+          "rooms.list": 1
+        },
+        "rooms.list": {
+          "rooms.list": 2
+        }
+      },
+      "errors": [
+        {
+          "id": "qinghe/公寓台账",
+          "expected": "apartments.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "georgia-dca-8306c48d/Part I-Project Identification",
+          "expected": "apartments.detail",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "beijing-tongzhou-019ddf57/通州",
+          "expected": "apartments.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "jilin-housing-3eb11573/Sheet1",
+          "expected": "rooms.detail",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "us-gsa-11c0a0eb/October 2026",
+          "expected": "leases.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "leasecodex-de93a1b8/Lease Abstract",
+          "expected": "leases.detail",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "ledgerbrook-c88e5f5f/Leases",
+          "expected": "leases.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "ledgerbrook-c88e5f5f/Properties",
+          "expected": "apartments.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "opendocs-9842bd7a/Table 1",
+          "expected": "openingBills.detail",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "spreadsheetdaddy-6ff3c50a/Rent Payment Tracker Template E",
+          "expected": "openingBills.list",
+          "predicted": "rooms.list"
+        }
+      ]
+    },
+    "current": {
+      "sheets": 14,
+      "correct": 10,
+      "accuracy": 0.7142857142857143,
+      "macro_f1_present_classes": 0.6654761904761904,
+      "entity_accuracy": 0.7857142857142857,
+      "layout_accuracy": 0.8571428571428571,
+      "unassigned": 0,
+      "per_class": {
+        "apartments.detail": {
+          "correct": 1,
+          "total": 2,
+          "accuracy": 0.5
+        },
+        "apartments.list": {
+          "correct": 0,
+          "total": 2,
+          "accuracy": 0.0
+        },
+        "rooms.detail": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "rooms.list": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "leases.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "leases.list": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "openingBills.detail": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "openingBills.list": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        }
+      },
+      "confusion": {
+        "apartments.detail": {
+          "apartments.detail": 1,
+          "apartments.list": 1
+        },
+        "apartments.list": {
+          "rooms.list": 1,
+          "leases.list": 1
+        },
+        "leases.detail": {
+          "leases.detail": 1
+        },
+        "leases.list": {
+          "leases.list": 3
+        },
+        "openingBills.detail": {
+          "openingBills.detail": 1
+        },
+        "openingBills.list": {
+          "openingBills.list": 2
+        },
+        "rooms.detail": {
+          "apartments.list": 1
+        },
+        "rooms.list": {
+          "rooms.list": 2
+        }
+      },
+      "errors": [
+        {
+          "id": "georgia-dca-8306c48d/Part I-Project Identification",
+          "expected": "apartments.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "beijing-tongzhou-019ddf57/通州",
+          "expected": "apartments.list",
+          "predicted": "rooms.list"
+        },
+        {
+          "id": "jilin-housing-3eb11573/Sheet1",
+          "expected": "rooms.detail",
+          "predicted": "apartments.list"
+        },
+        {
+          "id": "ledgerbrook-c88e5f5f/Properties",
+          "expected": "apartments.list",
+          "predicted": "leases.list"
+        }
+      ]
+    }
+  },
+  "workbook_split_counts": {
+    "apartments.detail": {
+      "train": 3,
+      "validation": 1,
+      "test": 2
+    },
+    "apartments.list": {
+      "train": 3,
+      "validation": 0,
+      "test": 2
+    },
+    "rooms.detail": {
+      "train": 1,
+      "validation": 0,
+      "test": 1
+    },
+    "rooms.list": {
+      "train": 1,
+      "validation": 1,
+      "test": 2
+    },
+    "leases.detail": {
+      "train": 2,
+      "validation": 1,
+      "test": 1
+    },
+    "leases.list": {
+      "train": 3,
+      "validation": 0,
+      "test": 3
+    },
+    "openingBills.detail": {
+      "train": 1,
+      "validation": 0,
+      "test": 1
+    },
+    "openingBills.list": {
+      "train": 1,
+      "validation": 0,
+      "test": 2
+    }
+  },
   "test_all": {
-    "sheets": 152,
-    "correct": 131,
-    "accuracy": 0.8618421052631579,
-    "macro_f1_present_classes": 0.8583324507286421,
-    "entity_accuracy": 0.9342105263157895,
-    "layout_accuracy": 0.9144736842105263,
+    "sheets": 162,
+    "correct": 135,
+    "accuracy": 0.8333333333333334,
+    "macro_f1_present_classes": 0.8302458973105328,
+    "entity_accuracy": 0.9197530864197531,
+    "layout_accuracy": 0.8950617283950617,
     "unassigned": 0,
     "per_class": {
       "apartments.detail": {
-        "correct": 17,
-        "total": 19
+        "correct": 18,
+        "total": 20,
+        "accuracy": 0.9
       },
       "apartments.list": {
-        "correct": 15,
-        "total": 18
+        "correct": 16,
+        "total": 20,
+        "accuracy": 0.8
       },
       "rooms.detail": {
-        "correct": 17,
-        "total": 18
+        "correct": 16,
+        "total": 19,
+        "accuracy": 0.8421052631578947
       },
       "rooms.list": {
-        "correct": 20,
-        "total": 20
+        "correct": 21,
+        "total": 21,
+        "accuracy": 1.0
       },
       "leases.detail": {
-        "correct": 12,
-        "total": 19
+        "correct": 13,
+        "total": 20,
+        "accuracy": 0.65
       },
       "leases.list": {
-        "correct": 14,
-        "total": 20
+        "correct": 15,
+        "total": 22,
+        "accuracy": 0.6818181818181818
       },
       "openingBills.detail": {
-        "correct": 18,
-        "total": 18
+        "correct": 16,
+        "total": 19,
+        "accuracy": 0.8421052631578947
       },
       "openingBills.list": {
-        "correct": 18,
-        "total": 20
+        "correct": 20,
+        "total": 21,
+        "accuracy": 0.9523809523809523
       }
     },
     "confusion": {
       "apartments.detail": {
         "leases.detail": 1,
-        "apartments.detail": 17,
+        "apartments.detail": 18,
         "apartments.list": 1
       },
       "apartments.list": {
-        "apartments.detail": 3,
-        "apartments.list": 15
+        "apartments.detail": 2,
+        "apartments.list": 16,
+        "rooms.list": 1,
+        "leases.list": 1
       },
       "leases.detail": {
-        "leases.detail": 12,
+        "leases.detail": 13,
         "leases.list": 3,
         "rooms.detail": 2,
         "openingBills.detail": 2
       },
       "leases.list": {
         "apartments.detail": 1,
-        "leases.list": 14,
-        "leases.detail": 1,
+        "leases.list": 15,
+        "leases.detail": 2,
         "rooms.list": 2,
         "openingBills.detail": 1,
         "openingBills.list": 1
       },
       "openingBills.detail": {
-        "openingBills.detail": 18
+        "openingBills.detail": 16,
+        "openingBills.list": 3
       },
       "openingBills.list": {
-        "openingBills.detail": 2,
-        "openingBills.list": 18
+        "openingBills.list": 20,
+        "openingBills.detail": 1
       },
       "rooms.detail": {
-        "rooms.detail": 17,
-        "rooms.list": 1
+        "rooms.detail": 16,
+        "rooms.list": 2,
+        "apartments.list": 1
       },
       "rooms.list": {
-        "rooms.list": 20
+        "rooms.list": 21
       }
     },
     "errors": [
@@ -1321,6 +2207,11 @@
         "id": "district-transfer/apartments.list/0",
         "expected": "apartments.list",
         "predicted": "apartments.detail"
+      },
+      {
+        "id": "district-transfer/rooms.detail/5",
+        "expected": "rooms.detail",
+        "predicted": "rooms.list"
       },
       {
         "id": "district-transfer/leases.detail/1",
@@ -1338,9 +2229,9 @@
         "predicted": "apartments.detail"
       },
       {
-        "id": "district-transfer/openingBills.list/0",
-        "expected": "openingBills.list",
-        "predicted": "openingBills.detail"
+        "id": "district-transfer/openingBills.detail/1",
+        "expected": "openingBills.detail",
+        "predicted": "openingBills.list"
       },
       {
         "id": "agency-record/apartments.list/0",
@@ -1368,9 +2259,9 @@
         "predicted": "rooms.list"
       },
       {
-        "id": "monthly-handoff/apartments.list/0",
-        "expected": "apartments.list",
-        "predicted": "apartments.detail"
+        "id": "agency-record/openingBills.detail/1",
+        "expected": "openingBills.detail",
+        "predicted": "openingBills.list"
       },
       {
         "id": "monthly-handoff/leases.detail/0",
@@ -1408,14 +2299,39 @@
         "predicted": "rooms.list"
       },
       {
+        "id": "monthly-handoff/openingBills.detail/1",
+        "expected": "openingBills.detail",
+        "predicted": "openingBills.list"
+      },
+      {
         "id": "monthly-handoff/openingBills.list/0",
         "expected": "openingBills.list",
         "predicted": "openingBills.detail"
       },
       {
-        "id": "qinghe/公寓台账",
+        "id": "lookhome/合同清单",
+        "expected": "leases.list",
+        "predicted": "leases.detail"
+      },
+      {
+        "id": "georgia-dca-8306c48d/Part I-Project Identification",
         "expected": "apartments.detail",
         "predicted": "apartments.list"
+      },
+      {
+        "id": "beijing-tongzhou-019ddf57/通州",
+        "expected": "apartments.list",
+        "predicted": "rooms.list"
+      },
+      {
+        "id": "jilin-housing-3eb11573/Sheet1",
+        "expected": "rooms.detail",
+        "predicted": "apartments.list"
+      },
+      {
+        "id": "ledgerbrook-c88e5f5f/Properties",
+        "expected": "apartments.list",
+        "predicted": "leases.list"
       }
     ]
   }

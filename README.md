@@ -1,6 +1,6 @@
 # Rental Hub 模型训练
 
-这里维护数据准备、样本标注、训练、评估与权重导出。工作表分流使用 [636 张 sheet 的训练与评估数据](sheet-routing/README.md)，字段映射使用 [243 条列标注](import-columns/README.md)。原始客户工作簿保存在提供者本地。
+这里维护数据准备、样本标注、训练、评估与权重导出。工作表分流使用 [664 张 sheet 的训练与评估数据](sheet-routing/README.md)，字段映射使用 [243 条列标注](import-columns/README.md)。公开原件的来源与 SHA-256 随数据保存，仓库只收录脱敏特征。
 
 ## 独立训练
 
@@ -22,7 +22,7 @@ python3.12 -m venv .venv
 
 ## 更新规则对照
 
-常规训练直接使用随仓库保存的数据。更新样本或产品规则时，先在指定的 rental-hub 版本执行 `pnpm --filter @rental-hub/api build`，再执行以下命令。它读取产品 OpenAPI 字段契约，调用已构建的规则生成字段基线和 sheet 输入。原始工作簿的四张 sheet 使用收集时留下的脱敏快照与基线。
+常规训练直接使用随仓库保存的数据。更新样本或产品规则时，先在指定的 rental-hub 版本执行 `pnpm --filter @rental-hub/api build`，再执行以下命令。它读取产品 OpenAPI 字段契约，调用已构建的规则生成字段基线和 sheet 输入。28 张公开原表和 4 张青禾原表使用收集时验证的脱敏快照。重新采集公开原件的命令见[工作表分流说明](sheet-routing/README.md)。
 
 ```sh
 .venv/bin/python refresh_baselines.py /path/to/rental-hub
