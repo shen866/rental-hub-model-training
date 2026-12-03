@@ -27,3 +27,7 @@ python3.12 -m venv .venv
 ```sh
 .venv/bin/python refresh_baselines.py /path/to/rental-hub
 ```
+
+## 复杂布局抽取实验
+
+[分区公寓表与横向租约表对照](layout-benchmark/README.md)逐条比较规则、规则加小模型、再加本地 LLM 能否读对记录数、字段、原值及标题和值的源坐标。

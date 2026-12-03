@@ -1,0 +1,194 @@
+{
+  "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "mlx_lm": "0.32.2",
+  "mlx": "0.32.5",
+  "transformers": "5.25.1",
+  "presentation": "grid",
+  "temperature": 0,
+  "max_tokens": 1600,
+  "samples": {
+    "s01": {
+      "called": false,
+      "result": {
+        "target": "apartments",
+        "records": [
+          {
+            "apartmentName": [
+              "A5",
+              "A6"
+            ],
+            "address": [
+              "B5",
+              "B6"
+            ],
+            "landlordName": [
+              "C5",
+              "C6"
+            ],
+            "landlordPhone": [
+              "D5",
+              "D6"
+            ],
+            "defaultWaterUnitPrice": [
+              "A9",
+              "A10"
+            ],
+            "defaultPowerUnitPrice": [
+              "B9",
+              "B10"
+            ],
+            "defaultManagementFee": [
+              "C9",
+              "C10"
+            ],
+            "defaultNetworkFee": [
+              "D9",
+              "D10"
+            ],
+            "defaultSanitationFee": [
+              "E9",
+              "E10"
+            ],
+            "startDate": [
+              "A13",
+              "A14"
+            ],
+            "endDate": [
+              "B13",
+              "B14"
+            ],
+            "rentAmount": [
+              "C13",
+              "C14"
+            ],
+            "rentCycle": [
+              "D13",
+              "D14"
+            ],
+            "paymentDay": [
+              "E13",
+              "E14"
+            ],
+            "rentStartDate": [
+              "A15",
+              "A16"
+            ],
+            "billedThroughMonth": [
+              "B15",
+              "B16"
+            ],
+            "depositAmount": [
+              "C15",
+              "C16"
+            ],
+            "depositPaidAmount": [
+              "D15",
+              "D16"
+            ]
+          }
+        ],
+        "status": "ok"
+      }
+    },
+    "s02": {
+      "called": true,
+      "seconds": 1.1,
+      "input_tokens": 1151,
+      "output_tokens": 20,
+      "input_sha256": "8ae2cd12a64992b81cf87cb1e90a5aafcf8ecff653ba6825562673546f1444e3",
+      "raw": "{\"target\":\"projectName\",\"records\":[{\"项目名称\":[\"F26\",\"Example Court\"]}]}\"",
+      "error": "Extra data: line 1 column 70 (char 69)",
+      "result": {
+        "target": "apartments",
+        "records": [],
+        "status": "abstain"
+      }
+    },
+    "s03": {
+      "called": true,
+      "seconds": 4.57,
+      "input_tokens": 783,
+      "output_tokens": 194,
+      "input_sha256": "65fc5b4bf0e5aa32ea4eb285b8363453c7da6a517e06b6d634f1b845050f248b",
+      "raw": "{\n  \"target\": \"apartments\",\n  \"records\": [\n    {\n      \"公寓名称\": [\"D4\", \"示例南苑\"]\n    },\n    {\n      \"公寓地址\": [\"G4\", \"测试路8号\"]\n    },\n    {\n      \"房东姓名\": [\"D5\", \"示例甲\"]\n    },\n    {\n      \"房东手机号\": [\"G5\", \"13000000002\"]\n    },\n    {\n      \"合同开始日期\": [\"D9\", \"2026-03-01\"]\n    },\n    {\n      \"合同结束日期\": [\"G9\", \"2027-02-28\"]\n    },\n    {\n      \"整租租金\": [\"D10\", \"3800\"]\n    },\n    {\n      \"付房东押金\": [\"G10\", \"3800\"]\n    }\n  ]\n}",
+      "error": "invalid field or coordinate: 公寓名称 ['D4', '示例南苑']",
+      "result": {
+        "status": "abstain",
+        "records": [],
+        "target": "",
+        "reason": "「接房交接卡」第 12 行无法识别为字段名，分区登记表每组字段下只能填写一行数据"
+      }
+    },
+    "s04": {
+      "called": true,
+      "seconds": 6.41,
+      "input_tokens": 1112,
+      "output_tokens": 268,
+      "input_sha256": "e2db9dde3fda4a16d0719bfa81c5c9e8a1bf86adea36fe1ea9626db1f21f63fc",
+      "raw": "{\"target\":\"公寓名称\",\"records\":[{\"公寓地址\":[\"B26\",\"B26\"]},{\"房东姓名\":[\"I16\",\"I16\"]},{\"房东手机号\":[\"M16\",\"M16\"]},{\"合同开始日期\":[\"B29\",\"B29\"]},{\"合同结束日期\":[\"B30\",\"B30\"]},{\"整租租金\":[\"B31\",\"B31\"]},{\"付款周期\":[\"B32\",\"B32\"]},{\"已出账至月份\":[\"B33\",\"B33\"]},{\"每期付款日\":[\"B34\",\"B34\"]},{\"起收租日期\":[\"B35\",\"B35\"]},{\"递增规则JSON\":[\"B36\",\"B36\"]},{\"付房东押金\":[\"B37\",\"B37\"]},{\"房东押金实际余额\":[\"B38\",\"B38\"]},{\"租客通用水费单价\":[\"B39\",\"B39\"]},{\"租客通用电费单价\":[\"B40\",\"B40\"]},{\"租客通用管理费\":[\"B41\",\"B41\"]},{\"租客通用网费\":[\"B42\",\"B42\"]},{\"租客通用卫生费\":[\"B43\",\"B43\"]},{\"公寓编号\":[\"B44\",\"B44\"]}]}\"",
+      "error": "Extra data: line 1 column 501 (char 500)",
+      "result": {
+        "target": "apartments",
+        "records": [],
+        "status": "abstain"
+      }
+    },
+    "s05": {
+      "called": true,
+      "seconds": 2.33,
+      "input_tokens": 1732,
+      "output_tokens": 56,
+      "input_sha256": "36952f98c6c769b6da8edee09e28f5bfeab3f44dc9f93b5365e944dbf3a138f7",
+      "raw": "{\"target\":\"rent\",\"records\":[{\"租约开始日期\":[\"B21\",\"D21\"],\"租约结束日期\":[\"B22\",\"D22\"],\"租金\":[\"B23\",\"D23\"],\"管理费\":[\"B24\",\"D24\"]}]}\"",
+      "error": "Extra data: line 1 column 117 (char 116)",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      }
+    },
+    "s06": {
+      "called": true,
+      "seconds": 14.37,
+      "input_tokens": 893,
+      "output_tokens": 647,
+      "input_sha256": "68d2b37ad56547e5acebdc0fdc1e97ffbc3b351c0835d47a9f9e20dfc844e7c8",
+      "raw": "{\n  \"target\": \"leases\",\n  \"records\": [\n    {\n      \"房间号\": [\"B3\", \"B4\"],\n      \"租客姓名\": [\"B4\", \"示例甲\"],\n      \"租约开始日期\": [\"B5\", \"2026-01-01\"],\n      \"租约结束日期\": [\"B6\", \"2026-12-31\"],\n      \"租金\": [\"B7\", 2200],\n      \"网费\": [\"B8\", 0],\n      \"每期付款日\": [],\n      \"已出账至月份\": [],\n      \"起收租日期\": [],\n      \"管理费\": [],\n      \"水费单价\": [],\n      \"电费单价\": [],\n      \"水表上期读数\": [],\n      \"电表上期读数\": [],\n      \"其他周期费用JSON\": [],\n      \"到期自动续租\": [],\n      \"网费最后使用日\": [],\n      \"网费已出账至日期\": [],\n      \"公寓编号\": []\n    },\n    {\n      \"房间号\": [\"C3\", \"C4\"],\n      \"租客姓名\": [\"C4\", \"示例乙\"],\n      \"租约开始日期\": [\"C5\", \"2026-02-01\"],\n      \"租约结束日期\": [\"C6\", \"2027-01-31\"],\n      \"租金\": [\"C7\", 2200],\n      \"网费\": [\"C8\", 0],\n      \"每期付款日\": [],\n      \"已出账至月份\": [],\n      \"起收租日期\": [],\n      \"管理费\": [],\n      \"水费单价\": [],\n      \"电费单价\": [],\n      \"水表上期读数\": [],\n      \"电表上期读数\": [],\n      \"其他周期费用JSON\": [],\n      \"到期自动续租\": [],\n      \"网费最后使用日\": [],\n      \"网费已出账至日期\": [],\n      \"公寓编号\": []\n    },\n    {\n      \"房间号\": [\"D3\", \"D4\"],\n      \"租客姓名\": [\"D4\", \"示例丙\"],\n      \"租约开始日期\": [\"D5\", \"2026-03-01\"],\n      \"租约结束日期\": [\"D6\", \"2027-02-28\"],\n      \"租金\": [\"D7\", 2400],\n      \"网费\": [\"D8\", 30],\n      \"每期付款日\": [],\n      \"已出账至月份\": [],\n      \"起收租日期\": [],\n      \"管理费\": [],\n      \"水费单价\": [],\n      \"电费单价\": [],\n      \"水表上期读数\": [],\n      \"电表上期读数\": [],\n      \"其他周期费用JSON\": [],\n      \"到期自动续租\": [],\n      \"网费最后使用日\": [],\n      \"网费已出账至日期\": [],\n      \"公寓编号\": []\n    }\n  ]\n}",
+      "error": "invalid field or coordinate: 租客姓名 ['B4', '示例甲']",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      }
+    },
+    "s07": {
+      "called": true,
+      "seconds": 5.71,
+      "input_tokens": 816,
+      "output_tokens": 249,
+      "input_sha256": "037a1b7d3b18d2e431fccefd367050eb39529295be239e00c696afcf1e443ff9",
+      "raw": "{\n  \"target\": \"leases\",\n  \"records\": [\n    {\n      \"房间号\": [\n        \"C6\",\n        \"E6\"\n      ],\n      \"租客姓名\": [\n        \"C7\",\n        \"E7\"\n      ],\n      \"租金\": [\n        \"C8\",\n        \"E8\"\n      ],\n      \"管理费\": [\n        \"C9\",\n        \"E9\"\n      ],\n      \"网费\": [\n        \"C8\",\n        \"H8\"\n      ],\n      \"卫生费\": [\n        \"C9\",\n        \"G9\"\n      ],\n      \"房租押金\": [\n        \"C9\",\n        \"E9\"\n      ],\n      \"租约开始日期\": [\n        \"C11\",\n        \"E11\"\n      ],\n      \"租约结束日期\": [\n        \"C12\",\n        \"E12\"\n      ],\n      \"每期付款日\": [\n        \"C8\",\n        \"D8\"\n      ],\n      \"已出账至月份\": [\n        \"C8\",\n        \"H8\"\n      ],\n      \"公寓编号\": [\n        \"C4\",\n        \"C4\"\n      ]\n    }\n  ]\n}",
+      "error": "invalid field or coordinate: 公寓编号 ['C4', 'C4']",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      }
+    },
+    "s08": {
+      "called": true,
+      "seconds": 5.85,
+      "input_tokens": 1596,
+      "output_tokens": 225,
+      "input_sha256": "b1fe1191b616fb119f183af826f00cee1fe9470fe211048d6565bc21230293ea",
+      "raw": "{\"target\":\"leases\",\"records\":[{\"租客姓名\":[\"B27\",\"B27\"]},{\"租客手机号\":[\"B27\",\"B27\"]},{\"租约开始日期\":[\"B21\",\"B21\"]},{\"租约结束日期\":[\"B22\",\"B22\"]},{\"租金\":[\"C23\",\"C23\"]},{\"管理费\":[\"C24\",\"C24\"]},{\"网费\":[\"C24\",\"C24\"]},{\"卫生费\":[\"C24\",\"C24\"]},{\"房租押金\":[\"C23\",\"C23\"]},{\"当前钥匙押金\":[\"C23\",\"C23\"]},{\"持有钥匙数\":[\"C23\",\"C23\"]},{\"水费单价\":[\"C23\",\"C23\"]},{\"电费单价\":[\"C23\",\"C23\"]},{\"已出账至月份\":[\"B22\",\"B22\"]},{\"每期付款日\":[\"B22\",\"B22\"]},{\"付款周期\":[\"B21\",\"B21\"]},{\"公寓编号\":[\"B21\",\"B21\"]}]}\"",
+      "error": "Extra data: line 1 column 428 (char 427)",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      }
+    }
+  }
+}

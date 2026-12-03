@@ -1,0 +1,187 @@
+{
+  "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "mlx_lm": "0.32.2",
+  "mlx": "0.32.5",
+  "transformers": "5.25.1",
+  "temperature": 0,
+  "max_tokens": 1600,
+  "samples": {
+    "s01": {
+      "called": false,
+      "result": {
+        "target": "apartments",
+        "records": [
+          {
+            "apartmentName": [
+              "A5",
+              "A6"
+            ],
+            "address": [
+              "B5",
+              "B6"
+            ],
+            "landlordName": [
+              "C5",
+              "C6"
+            ],
+            "landlordPhone": [
+              "D5",
+              "D6"
+            ],
+            "defaultWaterUnitPrice": [
+              "A9",
+              "A10"
+            ],
+            "defaultPowerUnitPrice": [
+              "B9",
+              "B10"
+            ],
+            "defaultManagementFee": [
+              "C9",
+              "C10"
+            ],
+            "defaultNetworkFee": [
+              "D9",
+              "D10"
+            ],
+            "defaultSanitationFee": [
+              "E9",
+              "E10"
+            ],
+            "startDate": [
+              "A13",
+              "A14"
+            ],
+            "endDate": [
+              "B13",
+              "B14"
+            ],
+            "rentAmount": [
+              "C13",
+              "C14"
+            ],
+            "rentCycle": [
+              "D13",
+              "D14"
+            ],
+            "paymentDay": [
+              "E13",
+              "E14"
+            ],
+            "rentStartDate": [
+              "A15",
+              "A16"
+            ],
+            "billedThroughMonth": [
+              "B15",
+              "B16"
+            ],
+            "depositAmount": [
+              "C15",
+              "C16"
+            ],
+            "depositPaidAmount": [
+              "D15",
+              "D16"
+            ]
+          }
+        ],
+        "status": "ok"
+      }
+    },
+    "s02": {
+      "called": true,
+      "seconds": 2.04,
+      "input_tokens": 1192,
+      "output_tokens": 10,
+      "input_sha256": "0ed4bd197564d8cfc4d812f8e62c2ff05efb126a6ccbbcc1605f7460c70a267e",
+      "raw": "{\"target\":\"apartments\",\"records\":[]}",
+      "result": {
+        "target": "apartments",
+        "records": [],
+        "status": "ok"
+      }
+    },
+    "s03": {
+      "called": true,
+      "seconds": 3.14,
+      "input_tokens": 844,
+      "output_tokens": 123,
+      "input_sha256": "e420fd3a39536ab1394306670e7e969b9bf66d7067a1489320cab9f9a1fd9313",
+      "raw": "{\"target\":\"apartments\",\"records\":[{\"公寓名称\":[\"D4\",\"示例南苑\"],\"公寓地址\":[\"G4\",\"测试路8号\"],\"房东姓名\":[\"D5\",\"示例甲\"],\"房东手机号\":[\"G5\",\"13000000002\"],\"合同开始日期\":[\"D9\",\"2026-03-01\"],\"合同结束日期\":[\"G9\",\"2027-02-28\"],\"整租租金\":[\"D10\",\"3800\"],\"付房东押金\":[\"G10\",\"3800\"]}]}\"",
+      "error": "Extra data: line 1 column 233 (char 232)",
+      "result": {
+        "status": "abstain",
+        "records": [],
+        "target": "",
+        "reason": "「接房交接卡」第 12 行无法识别为字段名，分区登记表每组字段下只能填写一行数据"
+      }
+    },
+    "s04": {
+      "called": true,
+      "seconds": 0.86,
+      "input_tokens": 1149,
+      "output_tokens": 10,
+      "input_sha256": "3901d37938cfe4401f8413f8362a39847278052b5ab9e69cb0dfb74c51273651",
+      "raw": "{\"target\":\"apartments\",\"records\":[]}",
+      "result": {
+        "target": "apartments",
+        "records": [],
+        "status": "ok"
+      }
+    },
+    "s05": {
+      "called": true,
+      "seconds": 1.3,
+      "input_tokens": 1795,
+      "output_tokens": 8,
+      "input_sha256": "4d26577a0fe9ea38959abf9ab4dd1be6aee76ff518947f8ca9f7cecd2bde76a7",
+      "raw": "{\"target\":\"leases\",\"records\":[]}",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "ok"
+      }
+    },
+    "s06": {
+      "called": true,
+      "seconds": 0.74,
+      "input_tokens": 936,
+      "output_tokens": 8,
+      "input_sha256": "d859c8032667dc41aaf1bbdc7742f50bb3403af042b9c931c5f359be1888bd31",
+      "raw": "{\"target\":\"leases\",\"records\":[]}",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "ok"
+      }
+    },
+    "s07": {
+      "called": true,
+      "seconds": 0.71,
+      "input_tokens": 854,
+      "output_tokens": 8,
+      "input_sha256": "b1fdf68efd916a105672db570bb9fdcf0b62d491dde90b471b5e481104f3eeb3",
+      "raw": "{\"target\":\"leases\",\"records\":[]}",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "ok"
+      }
+    },
+    "s08": {
+      "called": true,
+      "seconds": 1.12,
+      "input_tokens": 1644,
+      "output_tokens": 8,
+      "input_sha256": "fb9b5a2d6b6b5b3b01019dad5c6a5c7fb3a0201c86dd38f0d6d19039edf875b5",
+      "raw": "{\"target\":\"leases\",\"records\":[]}",
+      "result": {
+        "target": "leases",
+        "records": [],
+        "status": "ok"
+      }
+    }
+  }
+}

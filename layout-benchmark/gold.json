@@ -1,0 +1,360 @@
+{
+  "s01": {
+    "target": "apartments",
+    "records": [
+      {
+        "apartmentName": [
+          "A5",
+          "A6",
+          "青禾公寓（导入测试）"
+        ],
+        "address": [
+          "B5",
+          "B6",
+          "示例市青禾路 18 号"
+        ],
+        "landlordName": [
+          "C5",
+          "C6",
+          "测试房东"
+        ],
+        "landlordPhone": [
+          "D5",
+          "D6",
+          "13000000001"
+        ],
+        "defaultWaterUnitPrice": [
+          "A9",
+          "A10",
+          4.5
+        ],
+        "defaultPowerUnitPrice": [
+          "B9",
+          "B10",
+          1.1
+        ],
+        "defaultManagementFee": [
+          "C9",
+          "C10",
+          50
+        ],
+        "defaultNetworkFee": [
+          "D9",
+          "D10",
+          30
+        ],
+        "defaultSanitationFee": [
+          "E9",
+          "E10",
+          10
+        ],
+        "startDate": [
+          "A13",
+          "A14",
+          "2026-06-01"
+        ],
+        "endDate": [
+          "B13",
+          "B14",
+          "2029-05-31"
+        ],
+        "rentAmount": [
+          "C13",
+          "C14",
+          4000
+        ],
+        "rentCycle": [
+          "D13",
+          "D14",
+          "月付"
+        ],
+        "paymentDay": [
+          "E13",
+          "E14",
+          1
+        ],
+        "rentStartDate": [
+          "A15",
+          "A16",
+          "2026-06-01"
+        ],
+        "billedThroughMonth": [
+          "B15",
+          "B16",
+          "2026-11"
+        ],
+        "depositAmount": [
+          "C15",
+          "C16",
+          4000
+        ],
+        "depositPaidAmount": [
+          "D15",
+          "D16",
+          4000
+        ]
+      }
+    ]
+  },
+  "s02": {
+    "target": "apartments",
+    "records": [
+      {
+        "apartmentName": [
+          "B26",
+          "F26",
+          "Example Court"
+        ]
+      }
+    ]
+  },
+  "s03": {
+    "target": "apartments",
+    "records": [
+      {
+        "apartmentName": [
+          "B4",
+          "D4",
+          "示例南苑"
+        ],
+        "address": [
+          "E4",
+          "G4",
+          "测试路8号"
+        ],
+        "landlordName": [
+          "B5",
+          "D5",
+          "示例甲"
+        ],
+        "landlordPhone": [
+          "E5",
+          "G5",
+          "13000000002"
+        ],
+        "startDate": [
+          "B9",
+          "D9",
+          "2026-03-01"
+        ],
+        "endDate": [
+          "E9",
+          "G9",
+          "2027-02-28"
+        ],
+        "rentAmount": [
+          "B10",
+          "D10",
+          3800
+        ],
+        "depositAmount": [
+          "E10",
+          "G10",
+          3800
+        ]
+      }
+    ]
+  },
+  "s04": {
+    "target": "apartments",
+    "records": []
+  },
+  "s05": {
+    "target": "leases",
+    "records": [
+      {
+        "roomNo": [
+          "B4",
+          "D4",
+          "001"
+        ],
+        "startDate": [
+          "B21",
+          "D21",
+          "20270101"
+        ],
+        "endDate": [
+          "B22",
+          "D22",
+          "20271231"
+        ],
+        "rentAmount": [
+          "B23",
+          "D23",
+          5600
+        ]
+      },
+      {
+        "roomNo": [
+          "B4",
+          "F4",
+          "002"
+        ],
+        "startDate": [
+          "B21",
+          "F21",
+          "20270115"
+        ],
+        "endDate": [
+          "B22",
+          "F22",
+          "20280114"
+        ],
+        "rentAmount": [
+          "B23",
+          "F23",
+          5600
+        ]
+      }
+    ]
+  },
+  "s06": {
+    "target": "leases",
+    "records": [
+      {
+        "roomNo": [
+          "A3",
+          "B3",
+          "001"
+        ],
+        "tenantName": [
+          "A4",
+          "B4",
+          "示例甲"
+        ],
+        "startDate": [
+          "A5",
+          "B5",
+          "2026-01-01"
+        ],
+        "endDate": [
+          "A6",
+          "B6",
+          "2026-12-31"
+        ],
+        "rentAmount": [
+          "A7",
+          "B7",
+          2200
+        ],
+        "networkFee": [
+          "A8",
+          "B8",
+          0
+        ]
+      },
+      {
+        "roomNo": [
+          "A3",
+          "C3",
+          "002"
+        ],
+        "tenantName": [
+          "A4",
+          "C4",
+          "示例乙"
+        ],
+        "startDate": [
+          "A5",
+          "C5",
+          "2026-02-01"
+        ],
+        "endDate": [
+          "A6",
+          "C6",
+          "2027-01-31"
+        ],
+        "rentAmount": [
+          "A7",
+          "C7",
+          2200
+        ]
+      },
+      {
+        "roomNo": [
+          "A3",
+          "D3",
+          "003"
+        ],
+        "tenantName": [
+          "A4",
+          "D4",
+          "示例丙"
+        ],
+        "startDate": [
+          "A5",
+          "D5",
+          "2026-03-01"
+        ],
+        "endDate": [
+          "A6",
+          "D6",
+          "2027-02-28"
+        ],
+        "rentAmount": [
+          "A7",
+          "D7",
+          2400
+        ],
+        "networkFee": [
+          "A8",
+          "D8",
+          30
+        ]
+      }
+    ]
+  },
+  "s07": {
+    "target": "leases",
+    "records": [
+      {
+        "roomNo": [
+          "C6",
+          "E6",
+          "010"
+        ],
+        "tenantName": [
+          "C7",
+          "E7",
+          "示例丁"
+        ],
+        "rentAmount": [
+          "C8",
+          "E8",
+          3200
+        ],
+        "depositAmount": [
+          "C9",
+          "E9",
+          3200
+        ]
+      },
+      {
+        "roomNo": [
+          "C6",
+          "G6",
+          "020"
+        ],
+        "tenantName": [
+          "C7",
+          "G7",
+          "示例戊"
+        ],
+        "rentAmount": [
+          "C8",
+          "G8",
+          3200
+        ],
+        "depositAmount": [
+          "C9",
+          "G9",
+          0
+        ]
+      }
+    ]
+  },
+  "s08": {
+    "target": "leases",
+    "records": []
+  }
+}

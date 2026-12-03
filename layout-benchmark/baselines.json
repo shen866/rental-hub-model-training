@@ -1,0 +1,347 @@
+{
+  "artifacts": {
+    "apps/api/dist/modules/imports/apartment-form-sections.js": "bf56cc6785328376054785c2d30f5329c13c1f40d58a99d1124036c8208affa6",
+    "apps/api/dist/modules/imports/apartment-import-columns.js": "0457a4666060a7615755d50ff50077848dbec58935d09e7e89d5d70f3810b1df",
+    "apps/api/dist/modules/imports/apartment-lease-defaults.js": "edfeffa91ac40711f5f1fd8a0c23ae1614a48b82c5915fb3e85d99227b8341b9",
+    "apps/api/dist/modules/imports/history-columns.js": "147e50467585d352d23a23665a60b5580c7b79be000d7f648f4e370e0a8e6ebc",
+    "apps/api/dist/modules/imports/import-choices.js": "72d1a2f89520ce4732a7249395952a67afaa7466a9a3ac9c66829029fa33c502",
+    "apps/api/dist/modules/imports/migration-sheets.js": "6fd5769dde65d3fde68c05182f503fcc36e782164810223df0d1f798031fece8",
+    "apps/api/dist/modules/imports/parsers/sheet-field-matching.js": "38b114ca1be3a3f16bab1641dc73fdb6cf222baf6ad74a2bdfd3ec04c3cb335a",
+    "apps/api/dist/modules/imports/parsers/sheet-layout.js": "9c6a806e3c5da213f91c600aa2a4a9e6ee7b3a41b266bee39c71b6ed05df281b",
+    "apps/api/dist/modules/imports/parsers/workbook-mapping.js": "9fa080879f25c23653ec2585ebc3dd16673272eaa21088cf46c788a94ec23f00",
+    "apps/api/dist/modules/imports/parsers/workbook-routing.js": "63f70b90b7b240cb5badd54965c5a651d5f56a204b132139dc92c878127f9efc",
+    "apps/api/dist/modules/imports/rent-cycle.js": "25d5ff5036920fd14f6b0c7ee977dfc604aa1316cf57f391ae8b6f80a36a2b46",
+    "apps/api/dist/modules/imports/types/history-row.type.js": "0fe6f708906e9b5369876b8e0b2f958a22a347f2a38db8a08db6b51696816465",
+    "apps/api/dist/modules/imports/types/operation-import-row.type.js": "ba446d0fdac99a41a64e84dfb803cc8b7dc5727fcda8d164fe0869eda815038f",
+    "predict.cjs": "d2158c7d6d8822aa4f11f18458dc5201bf80d91a4d2902c02dfb22c294c51676",
+    "weights-v1.json": "f002650477f5ad8e626f49d2c06ac242007a9c47ddc4b4a5acdd86cff1a2e4a5"
+  },
+  "schema": {
+    "apartments": {
+      "公寓名称": "apartmentName",
+      "公寓地址": "address",
+      "房东姓名": "landlordName",
+      "房东手机号": "landlordPhone",
+      "合同开始日期": "startDate",
+      "合同结束日期": "endDate",
+      "整租租金": "rentAmount",
+      "付款周期": "rentCycle",
+      "已出账至月份": "billedThroughMonth",
+      "每期付款日": "paymentDay",
+      "起收租日期": "rentStartDate",
+      "递增规则JSON": "escalations",
+      "付房东押金": "depositAmount",
+      "房东押金实际余额": "depositPaidAmount",
+      "租客通用水费单价": "defaultWaterUnitPrice",
+      "租客通用电费单价": "defaultPowerUnitPrice",
+      "租客通用管理费": "defaultManagementFee",
+      "租客通用网费": "defaultNetworkFee",
+      "租客通用卫生费": "defaultSanitationFee",
+      "公寓编号": "apartmentCode"
+    },
+    "rooms": {
+      "房间号": "roomNo",
+      "卧室数": "bedroomCount",
+      "卫生间数": "bathroomCount",
+      "起居室数": "livingRoomCount",
+      "当前房态": "status",
+      "本次空置开始日": "vacantSince",
+      "公寓编号": "apartmentCode"
+    },
+    "leases": {
+      "付款周期": "rentCycle",
+      "房间号": "roomNo",
+      "租客姓名": "tenantName",
+      "租客手机号": "tenantPhone",
+      "紧急联系人": "emergencyContact",
+      "已出账至月份": "billedThroughMonth",
+      "每期付款日": "paymentDay",
+      "租约开始日期": "startDate",
+      "租约结束日期": "endDate",
+      "租金": "rentAmount",
+      "管理费": "managementFee",
+      "网费": "networkFee",
+      "卫生费": "sanitationFee",
+      "房租押金": "depositAmount",
+      "当前钥匙押金": "keyDepositAmount",
+      "持有钥匙数": "keyHolding",
+      "水费单价": "waterUnitPrice",
+      "电费单价": "powerUnitPrice",
+      "水表上期读数": "waterBaseline",
+      "电表上期读数": "powerBaseline",
+      "其他周期费用JSON": "additionalFees",
+      "到期自动续租": "autoRenew",
+      "网费最后使用日": "networkStopDate",
+      "网费已出账至日期": "networkPrepaidThrough",
+      "公寓编号": "apartmentCode"
+    },
+    "openingBills": {
+      "收付方向": "direction",
+      "房间号": "roomNo",
+      "费用类型": "billType",
+      "费用账期": "period",
+      "账单金额": "amount",
+      "已核销金额": "settledAmount",
+      "付款截止日": "dueDate",
+      "公寓编号": "apartmentCode"
+    }
+  },
+  "samples": {
+    "s01": {
+      "rules": {
+        "target": "apartments",
+        "records": [
+          {
+            "apartmentName": [
+              "A5",
+              "A6"
+            ],
+            "address": [
+              "B5",
+              "B6"
+            ],
+            "landlordName": [
+              "C5",
+              "C6"
+            ],
+            "landlordPhone": [
+              "D5",
+              "D6"
+            ],
+            "defaultWaterUnitPrice": [
+              "A9",
+              "A10"
+            ],
+            "defaultPowerUnitPrice": [
+              "B9",
+              "B10"
+            ],
+            "defaultManagementFee": [
+              "C9",
+              "C10"
+            ],
+            "defaultNetworkFee": [
+              "D9",
+              "D10"
+            ],
+            "defaultSanitationFee": [
+              "E9",
+              "E10"
+            ],
+            "startDate": [
+              "A13",
+              "A14"
+            ],
+            "endDate": [
+              "B13",
+              "B14"
+            ],
+            "rentAmount": [
+              "C13",
+              "C14"
+            ],
+            "rentCycle": [
+              "D13",
+              "D14"
+            ],
+            "paymentDay": [
+              "E13",
+              "E14"
+            ],
+            "rentStartDate": [
+              "A15",
+              "A16"
+            ],
+            "billedThroughMonth": [
+              "B15",
+              "B16"
+            ],
+            "depositAmount": [
+              "C15",
+              "C16"
+            ],
+            "depositPaidAmount": [
+              "D15",
+              "D16"
+            ]
+          }
+        ],
+        "status": "ok"
+      },
+      "small": {
+        "target": "apartments",
+        "records": [
+          {
+            "apartmentName": [
+              "A5",
+              "A6"
+            ],
+            "address": [
+              "B5",
+              "B6"
+            ],
+            "landlordName": [
+              "C5",
+              "C6"
+            ],
+            "landlordPhone": [
+              "D5",
+              "D6"
+            ],
+            "defaultWaterUnitPrice": [
+              "A9",
+              "A10"
+            ],
+            "defaultPowerUnitPrice": [
+              "B9",
+              "B10"
+            ],
+            "defaultManagementFee": [
+              "C9",
+              "C10"
+            ],
+            "defaultNetworkFee": [
+              "D9",
+              "D10"
+            ],
+            "defaultSanitationFee": [
+              "E9",
+              "E10"
+            ],
+            "startDate": [
+              "A13",
+              "A14"
+            ],
+            "endDate": [
+              "B13",
+              "B14"
+            ],
+            "rentAmount": [
+              "C13",
+              "C14"
+            ],
+            "rentCycle": [
+              "D13",
+              "D14"
+            ],
+            "paymentDay": [
+              "E13",
+              "E14"
+            ],
+            "rentStartDate": [
+              "A15",
+              "A16"
+            ],
+            "billedThroughMonth": [
+              "B15",
+              "B16"
+            ],
+            "depositAmount": [
+              "C15",
+              "C16"
+            ],
+            "depositPaidAmount": [
+              "D15",
+              "D16"
+            ]
+          }
+        ],
+        "status": "ok"
+      },
+      "modelRoute": "apartments.detail"
+    },
+    "s02": {
+      "rules": {
+        "target": "",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "apartments",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "apartments.list"
+    },
+    "s03": {
+      "rules": {
+        "status": "abstain",
+        "records": [],
+        "target": "",
+        "reason": "「接房交接卡」第 12 行无法识别为字段名，分区登记表每组字段下只能填写一行数据"
+      },
+      "small": {
+        "status": "abstain",
+        "records": [],
+        "target": "",
+        "reason": "「接房交接卡」第 12 行无法识别为字段名，分区登记表每组字段下只能填写一行数据"
+      },
+      "modelRoute": "apartments.detail"
+    },
+    "s04": {
+      "rules": {
+        "target": "",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "apartments",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "apartments.list"
+    },
+    "s05": {
+      "rules": {
+        "target": "",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "leases.detail"
+    },
+    "s06": {
+      "rules": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "leases.detail"
+    },
+    "s07": {
+      "rules": {
+        "target": "",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "leases.list"
+    },
+    "s08": {
+      "rules": {
+        "target": "",
+        "records": [],
+        "status": "abstain"
+      },
+      "small": {
+        "target": "leases",
+        "records": [],
+        "status": "abstain"
+      },
+      "modelRoute": "leases.detail"
+    }
+  }
+}

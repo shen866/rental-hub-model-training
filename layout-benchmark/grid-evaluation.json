@@ -1,0 +1,2579 @@
+{
+  "sha256": {
+    "inputs.json": "78e43e0d71b380c4de0f6be0b2c5c30e22f87e90e4937bec0ff1ae81ae050a32",
+    "gold.json": "30efffad0a69fb875cf4a07dad98bbffa35a450bf99d5ff318d2dd2d0b1fa4bc",
+    "baselines.json": "e201b223fc8e8f84a212f710aec0d92e1b7bf670522042af2ae531e0ee54ee07",
+    "grid-results.json": "d36f0f56832a6da72fbfee2fe70518fd6ffd21ff3970efac0796d803ff1dec61"
+  },
+  "by_type": {
+    "apartments": {
+      "rules": {
+        "sheets": 4,
+        "count_exact": 1,
+        "produced": 1,
+        "expected": 3,
+        "abstained": 3,
+        "gold_fields": 27,
+        "pred_fields": 18,
+        "field": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "header_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "both_coordinates": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "sheet_exact": 1
+      },
+      "small": {
+        "sheets": 4,
+        "count_exact": 1,
+        "produced": 1,
+        "expected": 3,
+        "abstained": 3,
+        "gold_fields": 27,
+        "pred_fields": 18,
+        "field": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "header_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "both_coordinates": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "sheet_exact": 1
+      },
+      "llm": {
+        "sheets": 4,
+        "count_exact": 1,
+        "produced": 1,
+        "expected": 3,
+        "abstained": 3,
+        "gold_fields": 27,
+        "pred_fields": 18,
+        "field": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "header_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "value_coordinate": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "both_coordinates": {
+          "correct": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "sheet_exact": 1
+      }
+    },
+    "leases": {
+      "rules": {
+        "sheets": 4,
+        "count_exact": 0,
+        "produced": 0,
+        "expected": 7,
+        "abstained": 4,
+        "gold_fields": 33,
+        "pred_fields": 0,
+        "field": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "header_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "both_coordinates": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sheet_exact": 0
+      },
+      "small": {
+        "sheets": 4,
+        "count_exact": 0,
+        "produced": 0,
+        "expected": 7,
+        "abstained": 4,
+        "gold_fields": 33,
+        "pred_fields": 0,
+        "field": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "header_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "both_coordinates": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sheet_exact": 0
+      },
+      "llm": {
+        "sheets": 4,
+        "count_exact": 0,
+        "produced": 0,
+        "expected": 7,
+        "abstained": 4,
+        "gold_fields": 33,
+        "pred_fields": 0,
+        "field": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "header_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "value_coordinate": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "both_coordinates": {
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sheet_exact": 0
+      }
+    }
+  },
+  "sheets": {
+    "s01": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 1,
+          "produced": 1,
+          "expected": 1,
+          "abstained": 0,
+          "gold_fields": 18,
+          "pred_fields": 18,
+          "field": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "header_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "both_coordinates": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "sheet_exact": 1
+        },
+        "errors": []
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 1,
+          "produced": 1,
+          "expected": 1,
+          "abstained": 0,
+          "gold_fields": 18,
+          "pred_fields": 18,
+          "field": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "header_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "both_coordinates": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "sheet_exact": 1
+        },
+        "errors": []
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 1,
+          "produced": 1,
+          "expected": 1,
+          "abstained": 0,
+          "gold_fields": 18,
+          "pred_fields": 18,
+          "field": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "header_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "value_coordinate": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "both_coordinates": {
+            "correct": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "sheet_exact": 1
+        },
+        "errors": []
+      }
+    },
+    "s02": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 1,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B26",
+              "F26",
+              "Example Court"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 1,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B26",
+              "F26",
+              "Example Court"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 1,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B26",
+              "F26",
+              "Example Court"
+            ],
+            "predicted": null
+          }
+        ]
+      }
+    },
+    "s03": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "address",
+            "expected": [
+              "E4",
+              "G4",
+              "测试路8号"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B4",
+              "D4",
+              "示例南苑"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "E10",
+              "G10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "E9",
+              "G9",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordName",
+            "expected": [
+              "B5",
+              "D5",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordPhone",
+            "expected": [
+              "E5",
+              "G5",
+              "13000000002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B10",
+              "D10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B9",
+              "D9",
+              "2026-03-01"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "address",
+            "expected": [
+              "E4",
+              "G4",
+              "测试路8号"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B4",
+              "D4",
+              "示例南苑"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "E10",
+              "G10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "E9",
+              "G9",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordName",
+            "expected": [
+              "B5",
+              "D5",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordPhone",
+            "expected": [
+              "E5",
+              "G5",
+              "13000000002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B10",
+              "D10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B9",
+              "D9",
+              "2026-03-01"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 1,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "address",
+            "expected": [
+              "E4",
+              "G4",
+              "测试路8号"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "apartmentName",
+            "expected": [
+              "B4",
+              "D4",
+              "示例南苑"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "E10",
+              "G10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "E9",
+              "G9",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordName",
+            "expected": [
+              "B5",
+              "D5",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "landlordPhone",
+            "expected": [
+              "E5",
+              "G5",
+              "13000000002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B10",
+              "D10",
+              3800
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B9",
+              "D9",
+              "2026-03-01"
+            ],
+            "predicted": null
+          }
+        ]
+      }
+    },
+    "s04": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      }
+    },
+    "s05": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "D22",
+              "20271231"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "D23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "D4",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "D21",
+              "20270101"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "F22",
+              "20280114"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "F23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "F4",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "F21",
+              "20270115"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "D22",
+              "20271231"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "D23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "D4",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "D21",
+              "20270101"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "F22",
+              "20280114"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "F23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "F4",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "F21",
+              "20270115"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "D22",
+              "20271231"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "D23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "D4",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "D21",
+              "20270101"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "B22",
+              "F22",
+              "20280114"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "B23",
+              "F23",
+              5600
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "B4",
+              "F4",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "B21",
+              "F21",
+              "20270115"
+            ],
+            "predicted": null
+          }
+        ]
+      }
+    },
+    "s06": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 3,
+          "abstained": 1,
+          "gold_fields": 17,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "B6",
+              "2026-12-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "B8",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "B7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "B3",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "B5",
+              "2026-01-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "B4",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "C6",
+              "2027-01-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "C7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "C3",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "C5",
+              "2026-02-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "C4",
+              "示例乙"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "D6",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "D8",
+              30
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "D7",
+              2400
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "D3",
+              "003"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "D5",
+              "2026-03-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "D4",
+              "示例丙"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 3,
+          "abstained": 1,
+          "gold_fields": 17,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "B6",
+              "2026-12-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "B8",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "B7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "B3",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "B5",
+              "2026-01-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "B4",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "C6",
+              "2027-01-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "C7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "C3",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "C5",
+              "2026-02-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "C4",
+              "示例乙"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "D6",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "D8",
+              30
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "D7",
+              2400
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "D3",
+              "003"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "D5",
+              "2026-03-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "D4",
+              "示例丙"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 3,
+          "abstained": 1,
+          "gold_fields": 17,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "B6",
+              "2026-12-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "B8",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "B7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "B3",
+              "001"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "B5",
+              "2026-01-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "B4",
+              "示例甲"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "C6",
+              "2027-01-31"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "C7",
+              2200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "C3",
+              "002"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "C5",
+              "2026-02-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "C4",
+              "示例乙"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "endDate",
+            "expected": [
+              "A6",
+              "D6",
+              "2027-02-28"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "networkFee",
+            "expected": [
+              "A8",
+              "D8",
+              30
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "rentAmount",
+            "expected": [
+              "A7",
+              "D7",
+              2400
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "roomNo",
+            "expected": [
+              "A3",
+              "D3",
+              "003"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "startDate",
+            "expected": [
+              "A5",
+              "D5",
+              "2026-03-01"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 3,
+            "field": "tenantName",
+            "expected": [
+              "A4",
+              "D4",
+              "示例丙"
+            ],
+            "predicted": null
+          }
+        ]
+      }
+    },
+    "s07": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "E9",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "E8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "E6",
+              "010"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "E7",
+              "示例丁"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "G9",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "G8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "G6",
+              "020"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "G7",
+              "示例戊"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "E9",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "E8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "E6",
+              "010"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "E7",
+              "示例丁"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "G9",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "G8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "G6",
+              "020"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "G7",
+              "示例戊"
+            ],
+            "predicted": null
+          }
+        ]
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 2,
+          "abstained": 1,
+          "gold_fields": 8,
+          "pred_fields": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "sheet_exact": 0
+        },
+        "errors": [
+          {
+            "record": 1,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "E9",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "E8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "E6",
+              "010"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 1,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "E7",
+              "示例丁"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "depositAmount",
+            "expected": [
+              "C9",
+              "G9",
+              0
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "rentAmount",
+            "expected": [
+              "C8",
+              "G8",
+              3200
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "roomNo",
+            "expected": [
+              "C6",
+              "G6",
+              "020"
+            ],
+            "predicted": null
+          },
+          {
+            "record": 2,
+            "field": "tenantName",
+            "expected": [
+              "C7",
+              "G7",
+              "示例戊"
+            ],
+            "predicted": null
+          }
+        ]
+      }
+    },
+    "s08": {
+      "rules": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      },
+      "small": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      },
+      "llm": {
+        "scores": {
+          "sheets": 1,
+          "count_exact": 0,
+          "produced": 0,
+          "expected": 0,
+          "abstained": 1,
+          "gold_fields": 0,
+          "pred_fields": 0,
+          "sheet_exact": 0,
+          "field": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "header_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "value_coordinate": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "both_coordinates": {
+            "correct": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "errors": []
+      }
+    }
+  }
+}
