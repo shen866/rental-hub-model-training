@@ -1,0 +1,130 @@
+[
+  {
+    "id": "qinghe/公寓台账",
+    "group": "qinghe",
+    "split": "test",
+    "kind": "workbook",
+    "label": "apartments.detail",
+    "features": {
+      "text": "公寓 台账 公寓 台账 付款 公寓 合同 名称 周期 地址 总表 房东 手机 押金 拿房 整租 日期 登记 租客 租约 租金 费用 通用",
+      "shape": {
+        "two_col": 0.0,
+        "header_only": 0.0,
+        "long": 1,
+        "wide": 0.5,
+        "singleton_fraction": 0.375,
+        "dense_label_fraction": 0.375,
+        "many_field_rows": 1.0,
+        "left_label_fraction": 0.6875,
+        "pair_label_fraction": 0.3125,
+        "blank_fraction": 0.2,
+        "repeated_shape_fraction": 0.1875,
+        "numeric_row_fraction": 0.25,
+        "title_详情": 0.0,
+        "title_卡片": 0.0,
+        "title_登记": 0.0,
+        "title_汇总": 0.0,
+        "title_清单": 0.0,
+        "title_列表": 0.0,
+        "title_台账": 1.0
+      }
+    },
+    "baseline": "apartments.detail"
+  },
+  {
+    "id": "qinghe/出租单元",
+    "group": "qinghe",
+    "split": "test",
+    "kind": "workbook",
+    "label": "rooms.list",
+    "features": {
+      "text": "单元 单元 房态 房间 空置",
+      "shape": {
+        "two_col": 0.0,
+        "header_only": 0.0,
+        "long": 0.16666666666666666,
+        "wide": 0.6,
+        "singleton_fraction": 0.0,
+        "dense_label_fraction": 0.5,
+        "many_field_rows": 0.0,
+        "left_label_fraction": 0.5,
+        "pair_label_fraction": 0.0,
+        "blank_fraction": 0.0,
+        "repeated_shape_fraction": 0.0,
+        "numeric_row_fraction": 0.5,
+        "title_详情": 0.0,
+        "title_卡片": 0.0,
+        "title_登记": 0.0,
+        "title_汇总": 0.0,
+        "title_清单": 0.0,
+        "title_列表": 0.0,
+        "title_台账": 0.0
+      }
+    },
+    "baseline": "rooms.list"
+  },
+  {
+    "id": "qinghe/租约台账",
+    "group": "qinghe",
+    "split": "test",
+    "kind": "workbook",
+    "label": "leases.list",
+    "features": {
+      "text": "租约 台账 租约 台账 付款 到期 周期 房间 手机 押金 日期 租客 租约 租金 费用",
+      "shape": {
+        "two_col": 0.0,
+        "header_only": 0.0,
+        "long": 0.25,
+        "wide": 1,
+        "singleton_fraction": 0.0,
+        "dense_label_fraction": 0.3333333333333333,
+        "many_field_rows": 0.0,
+        "left_label_fraction": 0.3333333333333333,
+        "pair_label_fraction": 0.0,
+        "blank_fraction": 0.0,
+        "repeated_shape_fraction": 0.0,
+        "numeric_row_fraction": 0.6666666666666666,
+        "title_详情": 0.0,
+        "title_卡片": 0.0,
+        "title_登记": 0.0,
+        "title_汇总": 0.0,
+        "title_清单": 0.0,
+        "title_列表": 0.0,
+        "title_台账": 1.0
+      }
+    },
+    "baseline": "leases.list"
+  },
+  {
+    "id": "qinghe/账单",
+    "group": "qinghe",
+    "split": "test",
+    "kind": "workbook",
+    "label": "openingBills.list",
+    "features": {
+      "text": "账单 账单 付款 应付 应收 房间 押金 核销 租赁 租金 装修 账单 账期 费用 金额",
+      "shape": {
+        "two_col": 0.0,
+        "header_only": 0.0,
+        "long": 0.9166666666666666,
+        "wide": 0.9,
+        "singleton_fraction": 0.36363636363636365,
+        "dense_label_fraction": 0.5454545454545454,
+        "many_field_rows": 1.0,
+        "left_label_fraction": 0.45454545454545453,
+        "pair_label_fraction": 0.0,
+        "blank_fraction": 0.0,
+        "repeated_shape_fraction": 0.5454545454545454,
+        "numeric_row_fraction": 0.45454545454545453,
+        "title_详情": 0.0,
+        "title_卡片": 0.0,
+        "title_登记": 0.0,
+        "title_汇总": 0.0,
+        "title_清单": 0.0,
+        "title_列表": 0.0,
+        "title_台账": 0.0
+      }
+    },
+    "baseline": "openingBills.list"
+  }
+]

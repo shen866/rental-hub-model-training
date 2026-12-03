@@ -1,0 +1,29 @@
+# Rental Hub 模型训练
+
+这里维护数据准备、样本标注、训练、评估与权重导出。工作表分流使用 [636 张 sheet 的训练与评估数据](sheet-routing/README.md)，字段映射使用 [243 条列标注](import-columns/README.md)。原始客户工作簿保存在提供者本地。
+
+## 独立训练
+
+在本仓库根目录使用 Python 3.12。Git 中包含训练输入、依赖版本、基线快照和本轮评估结果。
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python sheet-routing/train.py
+.venv/bin/python import-columns/train.py
+.venv/bin/python export_models.py weights-v1.json
+```
+
+两个训练脚本可分别运行。导出命令把两个模型的词表、IDF、线性权重、分类标签和决策阈值写入一个版本化 JSON。将新文件放入使用端的 `scripts/import-models/weights-v1.json` 后，可从本仓库运行以下命令检查 Node 与 Python 预测是否一致。
+
+```sh
+.venv/bin/python verify_export.py /path/to/rental-hub/scripts/import-models/predict.cjs
+```
+
+## 更新规则对照
+
+常规训练直接使用随仓库保存的数据。更新样本或产品规则时，先在指定的 rental-hub 版本执行 `pnpm --filter @rental-hub/api build`，再执行以下命令。它读取产品 OpenAPI 字段契约，调用已构建的规则生成字段基线和 sheet 输入。原始工作簿的四张 sheet 使用收集时留下的脱敏快照与基线。
+
+```sh
+.venv/bin/python refresh_baselines.py /path/to/rental-hub
+```

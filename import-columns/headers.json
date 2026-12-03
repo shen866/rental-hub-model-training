@@ -1,0 +1,1312 @@
+[
+  {
+    "id": "techfunway",
+    "split": "train",
+    "url": "https://github.com/TechFunWay/rental/blob/21b4c9a348aacc003428db08ac8689d960cd8f0c/",
+    "terms": "MIT; Copyright (c) 2026 techfunway",
+    "tables": [
+      {
+        "name": "租客导入模板",
+        "target": "leases",
+        "location": "server/rental/importexport.go#L903",
+        "columns": {
+          "小区": {
+            "id": "R01",
+            "decision": "conditional",
+            "note": "小区名称须经房源对照表唯一定位到目标公寓，才能取公寓编号。"
+          },
+          "房号": {
+            "id": "R02",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "姓名": {
+            "id": "R03",
+            "decision": "direct",
+            "field": "tenantName"
+          },
+          "电话": {
+            "id": "R04",
+            "decision": "direct",
+            "field": "tenantPhone",
+            "note": "取租户档案中的本人手机号。座机或经办人号码单独复核。"
+          },
+          "身份证号": {
+            "id": "R05",
+            "decision": "unmapped"
+          },
+          "入住日期": {
+            "id": "Q07",
+            "decision": "conditional",
+            "note": "合同明确以入住日为起租日，或两日期核对一致，才填租约开始日期。"
+          },
+          "租约到期日": {
+            "id": "R06",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "押金": {
+            "id": "R07",
+            "decision": "direct",
+            "field": "depositAmount"
+          },
+          "水费模式": {
+            "id": "R08",
+            "decision": "unmapped"
+          },
+          "水费单价": {
+            "id": "R09",
+            "decision": "direct",
+            "field": "waterUnitPrice"
+          },
+          "水费包月金额": {
+            "id": "R10",
+            "decision": "conditional",
+            "note": "若为随租金收取的固定包月水费，可写其他周期费用JSON，并核对抄表计费以免重复。"
+          },
+          "缴费周期": {
+            "id": "R11",
+            "decision": "direct",
+            "field": "rentCycle"
+          },
+          "缴费日": {
+            "id": "R12",
+            "decision": "direct",
+            "field": "paymentDay"
+          },
+          "提前提醒天数": {
+            "id": "R13",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R14",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "房源导出",
+        "target": "rooms",
+        "location": "server/rental/importexport.go#L137",
+        "columns": {
+          "房号": {
+            "id": "R15",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "小区": {
+            "id": "R16",
+            "decision": "conditional",
+            "note": "小区名称须经房源对照表唯一定位到目标公寓，才能取公寓编号。"
+          },
+          "楼栋": {
+            "id": "R17",
+            "decision": "unmapped"
+          },
+          "单元": {
+            "id": "R18",
+            "decision": "unmapped"
+          },
+          "楼层": {
+            "id": "R19",
+            "decision": "unmapped"
+          },
+          "默认租金": {
+            "id": "R20",
+            "decision": "unmapped"
+          },
+          "默认卫生费": {
+            "id": "R21",
+            "decision": "unmapped"
+          },
+          "默认管理费": {
+            "id": "R22",
+            "decision": "unmapped"
+          },
+          "水费模式": {
+            "id": "R23",
+            "decision": "unmapped"
+          },
+          "水费单价": {
+            "id": "R24",
+            "decision": "unmapped"
+          },
+          "水费包月金额": {
+            "id": "R25",
+            "decision": "unmapped"
+          },
+          "电费单价": {
+            "id": "R26",
+            "decision": "unmapped"
+          },
+          "燃气单价": {
+            "id": "R27",
+            "decision": "unmapped"
+          },
+          "水表底数": {
+            "id": "R28",
+            "decision": "unmapped"
+          },
+          "电表底数": {
+            "id": "R29",
+            "decision": "unmapped"
+          },
+          "燃气表底数": {
+            "id": "R30",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R31",
+            "decision": "unmapped"
+          },
+          "缴费周期": {
+            "id": "R32",
+            "decision": "unmapped"
+          },
+          "缴费日": {
+            "id": "R33",
+            "decision": "unmapped"
+          },
+          "提前提醒天数": {
+            "id": "R34",
+            "decision": "unmapped"
+          },
+          "定位地址": {
+            "id": "R35",
+            "decision": "unmapped"
+          },
+          "面积(㎡)": {
+            "id": "R36",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "月度综合账单",
+        "target": "openingBills",
+        "location": "server/rental/importexport.go#L28",
+        "columns": {
+          "房号": {
+            "id": "R37",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "租户名": {
+            "id": "R38",
+            "decision": "unmapped"
+          },
+          "月份": {
+            "id": "R39",
+            "decision": "conditional",
+            "note": "年月对应费用账期。按来源约定的账期日期补全为年、月、日。"
+          },
+          "租金": {
+            "id": "R40",
+            "decision": "conditional",
+            "note": "将租金列拆为一条应收，费用类型填租金，账单金额取该项金额。"
+          },
+          "上月水表": {
+            "id": "R41",
+            "decision": "unmapped"
+          },
+          "本月水表": {
+            "id": "R42",
+            "decision": "unmapped"
+          },
+          "上月电表": {
+            "id": "R43",
+            "decision": "unmapped"
+          },
+          "本月电表": {
+            "id": "R44",
+            "decision": "unmapped"
+          },
+          "上月燃气表": {
+            "id": "R45",
+            "decision": "unmapped"
+          },
+          "本月燃气表": {
+            "id": "R46",
+            "decision": "unmapped"
+          },
+          "水费单价": {
+            "id": "R47",
+            "decision": "unmapped"
+          },
+          "电费单价": {
+            "id": "R48",
+            "decision": "unmapped"
+          },
+          "燃气单价": {
+            "id": "R49",
+            "decision": "unmapped"
+          },
+          "卫生费": {
+            "id": "R50",
+            "decision": "conditional",
+            "note": "将卫生费拆为一条应收，费用类型填固定费用，账单金额取该项金额。"
+          },
+          "管理费": {
+            "id": "R51",
+            "decision": "conditional",
+            "note": "将管理费拆为一条应收，费用类型填固定费用，账单金额取该项金额。"
+          },
+          "已收金额": {
+            "id": "Q10",
+            "decision": "conditional",
+            "note": "按核销明细将已收分到各费用行。没有分配依据时保留待核，避免重复入账。"
+          },
+          "备注": {
+            "id": "R52",
+            "decision": "unmapped"
+          },
+          "水费模式": {
+            "id": "R53",
+            "decision": "unmapped"
+          },
+          "缴费周期": {
+            "id": "R54",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "openleaseops",
+    "split": "train",
+    "url": "https://github.com/Evostructs/OpenLeaseOps/blob/7b3c59a4d2e52632dfd8c3e13c87e485e6b619b4/",
+    "terms": "MIT; Copyright (c) 2026 Lease Manager contributors",
+    "tables": [
+      {
+        "name": "合同导入模板",
+        "target": "leases",
+        "location": "app/services/contracts.py#L408",
+        "columns": {
+          "合同编号": {
+            "id": "R55",
+            "decision": "unmapped",
+            "note": "本行可选字段中没有来源合同编号。"
+          },
+          "楼塔": {
+            "id": "R56",
+            "decision": "unmapped"
+          },
+          "室号": {
+            "id": "R57",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "客户名称": {
+            "id": "Q16",
+            "decision": "conditional",
+            "note": "自然人签约时取其姓名。企业承租保留企业名称，交由业务确认承接方式。"
+          },
+          "出租面积": {
+            "id": "R58",
+            "decision": "unmapped"
+          },
+          "租金单价": {
+            "id": "R59",
+            "decision": "conditional",
+            "note": "优先取合同月租金。按面积日价计租时，用合同面积和约定的日租转月租规则换算。"
+          },
+          "签约类型": {
+            "id": "R60",
+            "decision": "unmapped"
+          },
+          "免租期": {
+            "id": "R61",
+            "decision": "unmapped"
+          },
+          "月租金": {
+            "id": "R62",
+            "decision": "direct",
+            "field": "rentAmount",
+            "note": "取合同月租金。多房合同须核对各房分项租金。"
+          },
+          "中介佣金": {
+            "id": "R63",
+            "decision": "unmapped"
+          },
+          "起租日": {
+            "id": "R64",
+            "decision": "direct",
+            "field": "startDate"
+          },
+          "终止日": {
+            "id": "R65",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "房源起租日": {
+            "id": "R66",
+            "decision": "conditional",
+            "note": "仅在该房源与整份租约同日起租时，才可填租约开始日期。"
+          },
+          "房源终止日": {
+            "id": "R67",
+            "decision": "conditional",
+            "note": "仅在该房源与整份租约同日终止时，才可填租约结束日期。"
+          },
+          "客户方对接人": {
+            "id": "R68",
+            "decision": "unmapped"
+          },
+          "联系电话": {
+            "id": "R69",
+            "decision": "conditional",
+            "note": "核实是自然人承租人本人的手机才填租客手机号。企业对接人电话单独保留。"
+          },
+          "我方对接人": {
+            "id": "R70",
+            "decision": "unmapped"
+          },
+          "我方飞书ID": {
+            "id": "R71",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R72",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "房源经营清单",
+        "target": "leases",
+        "location": "app/services/import_export.py#L968",
+        "columns": {
+          "塔楼": {
+            "id": "R73",
+            "decision": "unmapped"
+          },
+          "楼层": {
+            "id": "R74",
+            "decision": "unmapped"
+          },
+          "室号": {
+            "id": "R75",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "类型": {
+            "id": "R76",
+            "decision": "unmapped"
+          },
+          "面积": {
+            "id": "R77",
+            "decision": "unmapped"
+          },
+          "经营状态": {
+            "id": "R78",
+            "decision": "unmapped"
+          },
+          "客户名称": {
+            "id": "R79",
+            "decision": "conditional",
+            "note": "客户为自然人且是签约承租人时取租客姓名。企业名称需另行处理。"
+          },
+          "合同编号": {
+            "id": "R80",
+            "decision": "unmapped"
+          },
+          "起租日": {
+            "id": "R81",
+            "decision": "direct",
+            "field": "startDate"
+          },
+          "到期日": {
+            "id": "R82",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "月租金": {
+            "id": "R83",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "历史逾期金额": {
+            "id": "R84",
+            "decision": "unmapped"
+          },
+          "累计未收": {
+            "id": "R85",
+            "decision": "unmapped"
+          },
+          "下次跟进": {
+            "id": "R86",
+            "decision": "unmapped"
+          },
+          "资料缺失": {
+            "id": "R87",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R88",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "押金台账",
+        "target": "openingBills",
+        "location": "app/services/import_export.py#L843",
+        "columns": {
+          "合同编号": {
+            "id": "R89",
+            "decision": "unmapped"
+          },
+          "客户名称": {
+            "id": "R90",
+            "decision": "unmapped"
+          },
+          "室号": {
+            "id": "R91",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "塔楼": {
+            "id": "R92",
+            "decision": "unmapped"
+          },
+          "押金类型": {
+            "id": "R93",
+            "decision": "conditional",
+            "note": "核实属于应收押金后，来源押金子类归入费用类型“押金”。"
+          },
+          "应收金额": {
+            "id": "R94",
+            "decision": "direct",
+            "field": "amount"
+          },
+          "已收金额": {
+            "id": "R95",
+            "decision": "conditional",
+            "note": "该行收款明确核销同一笔应收押金时填已核销金额，核对退款、冲抵及重复流水。"
+          },
+          "未收金额": {
+            "id": "R96",
+            "decision": "unmapped"
+          },
+          "已退金额": {
+            "id": "R97",
+            "decision": "unmapped"
+          },
+          "已冲抵金额": {
+            "id": "Q17",
+            "decision": "conditional",
+            "note": "按抵扣记录关联被抵费用、账期和金额，计入该笔已核销金额，排除重复核销。"
+          },
+          "可用余额": {
+            "id": "R98",
+            "decision": "unmapped"
+          },
+          "押金状态": {
+            "id": "R99",
+            "decision": "unmapped"
+          },
+          "应收日期": {
+            "id": "Q08",
+            "decision": "direct",
+            "field": "dueDate",
+            "note": "取押金约定到期日。实际收取日期另计。"
+          },
+          "收取日期": {
+            "id": "R100",
+            "decision": "unmapped"
+          },
+          "退还日期": {
+            "id": "R101",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R102",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wenzhou",
+    "split": "train",
+    "url": "https://data.wenzhou.gov.cn/jdop_front/detail/data.do?iid=13363",
+    "terms": "公开字段字典；明细为登录开放。仅记录字段名。",
+    "tables": [
+      {
+        "name": "公租房配租信息",
+        "target": "leases",
+        "location": "数据项 / 中文名称",
+        "columns": {
+          "配租开始时间": {
+            "id": "Q14",
+            "decision": "conditional",
+            "note": "配租开始日与签署合同的起租日一致时，填租约开始日期。"
+          },
+          "配租结束时间": {
+            "id": "Q15",
+            "decision": "conditional",
+            "note": "配租结束日与签署合同的租约终止日一致时，填租约结束日期。"
+          },
+          "月租金": {
+            "id": "R103",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "配租人数": {
+            "id": "R104",
+            "decision": "unmapped"
+          },
+          "ID": {
+            "id": "R105",
+            "decision": "unmapped"
+          },
+          "房屋性质": {
+            "id": "R106",
+            "decision": "unmapped"
+          },
+          "单元号": {
+            "id": "R107",
+            "decision": "unmapped"
+          },
+          "房号": {
+            "id": "R108",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "房屋坐落": {
+            "id": "R109",
+            "decision": "unmapped"
+          },
+          "建筑面积": {
+            "id": "R110",
+            "decision": "unmapped"
+          },
+          "幢号": {
+            "id": "R111",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "new-taipei",
+    "split": "train",
+    "url": "https://data.gov.tw/dataset/173898",
+    "terms": "政府資料開放授權條款-第1版；新北市政府地政局。",
+    "tables": [
+      {
+        "name": "不動產實價登錄資訊-租賃案件",
+        "target": "rooms",
+        "location": "主要欄位說明 / 中文释义",
+        "columns": {
+          "鄉鎮市區": {
+            "id": "R112",
+            "decision": "unmapped"
+          },
+          "交易標的": {
+            "id": "R113",
+            "decision": "unmapped"
+          },
+          "土地區段位置建物區段門牌": {
+            "id": "R114",
+            "decision": "unmapped"
+          },
+          "土地面積平方公尺": {
+            "id": "R115",
+            "decision": "unmapped"
+          },
+          "都市土地使用分區": {
+            "id": "R116",
+            "decision": "unmapped"
+          },
+          "非都市土地使用分區": {
+            "id": "R117",
+            "decision": "unmapped"
+          },
+          "非都市土地使用編定": {
+            "id": "R118",
+            "decision": "unmapped"
+          },
+          "租賃年月日": {
+            "id": "R119",
+            "decision": "unmapped"
+          },
+          "租賃筆棟數": {
+            "id": "R120",
+            "decision": "unmapped"
+          },
+          "租賃層次": {
+            "id": "R121",
+            "decision": "unmapped"
+          },
+          "總樓層數": {
+            "id": "R122",
+            "decision": "unmapped"
+          },
+          "建物型態": {
+            "id": "R123",
+            "decision": "unmapped"
+          },
+          "主要用途": {
+            "id": "R124",
+            "decision": "unmapped"
+          },
+          "主要建材": {
+            "id": "R125",
+            "decision": "unmapped"
+          },
+          "建築完成年月": {
+            "id": "R126",
+            "decision": "unmapped"
+          },
+          "建物總面積平方公尺": {
+            "id": "R127",
+            "decision": "unmapped"
+          },
+          "建物現況格局-房": {
+            "id": "R128",
+            "decision": "direct",
+            "field": "bedroomCount"
+          },
+          "建物現況格局-廳": {
+            "id": "R129",
+            "decision": "direct",
+            "field": "livingRoomCount"
+          },
+          "建物現況格局-衛": {
+            "id": "R130",
+            "decision": "direct",
+            "field": "bathroomCount"
+          },
+          "建物現況格局-隔間": {
+            "id": "R131",
+            "decision": "unmapped"
+          },
+          "有無管理組織": {
+            "id": "R132",
+            "decision": "unmapped"
+          },
+          "有無附傢俱": {
+            "id": "R133",
+            "decision": "unmapped"
+          },
+          "總額元": {
+            "id": "R134",
+            "decision": "unmapped"
+          },
+          "單價元平方公尺": {
+            "id": "R135",
+            "decision": "unmapped"
+          },
+          "車位類別": {
+            "id": "R136",
+            "decision": "unmapped"
+          },
+          "車位面積平方公尺": {
+            "id": "R137",
+            "decision": "unmapped"
+          },
+          "車位總額元": {
+            "id": "R138",
+            "decision": "unmapped"
+          },
+          "備註": {
+            "id": "R139",
+            "decision": "unmapped"
+          },
+          "編號": {
+            "id": "R140",
+            "decision": "unmapped"
+          },
+          "出租型態": {
+            "id": "R141",
+            "decision": "unmapped"
+          },
+          "有無管理員": {
+            "id": "R142",
+            "decision": "unmapped"
+          },
+          "租賃期間": {
+            "id": "R143",
+            "decision": "unmapped"
+          },
+          "有無電梯": {
+            "id": "R144",
+            "decision": "unmapped"
+          },
+          "附屬設備": {
+            "id": "R145",
+            "decision": "unmapped"
+          },
+          "租賃住宅服務": {
+            "id": "R146",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "shanghai",
+    "split": "train",
+    "url": "https://fgj.sh.gov.cn/gfxwj/20200515/c307e493c99b42718d717c91b3c7dbf4.html",
+    "terms": "公开备案申请表，仅记录字段标签。",
+    "tables": [
+      {
+        "name": "出租人信息（用于拿房）",
+        "target": "apartments",
+        "location": "附件 网签备案申请书 / 出租人分区",
+        "columns": {
+          "姓名或名称": {
+            "id": "R147",
+            "decision": "conditional",
+            "note": "自然人出租时取房东姓名。单位出租时单独确认企业名称的承接方式。"
+          },
+          "证件类型": {
+            "id": "R148",
+            "decision": "unmapped"
+          },
+          "证件号码": {
+            "id": "R149",
+            "decision": "unmapped"
+          },
+          "联系电话": {
+            "id": "Q11",
+            "decision": "conditional",
+            "note": "核实为出租人本人的手机号才填房东手机号。座机或代理人电话留待核对。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "juntiy",
+    "split": "validation",
+    "url": "https://github.com/juntiy/property-billing-system/blob/9b9d48b6c9ba0e53ba9cbc93389b707b7925290a/",
+    "terms": "MIT; Copyright (c) 2026 juntiy",
+    "tables": [
+      {
+        "name": "租户信息",
+        "target": "leases",
+        "location": "server.js#L425",
+        "columns": {
+          "租户名称": {
+            "id": "R150",
+            "decision": "direct",
+            "field": "tenantName",
+            "note": "取租户档案中的承租人姓名。遇到企业抬头时单独复核。"
+          },
+          "位置/房号/铺位": {
+            "id": "Q12",
+            "decision": "conditional",
+            "note": "在对应公寓内唯一匹配出租单元时取房间号。地址或铺位须先查房源对照。"
+          },
+          "联系电话": {
+            "id": "R151",
+            "decision": "direct",
+            "field": "tenantPhone",
+            "note": "取租户档案中的本人手机号。座机或经办人号码单独复核。"
+          },
+          "合同开始(YYYY-MM-DD)": {
+            "id": "R152",
+            "decision": "direct",
+            "field": "startDate"
+          },
+          "合同结束(YYYY-MM-DD)": {
+            "id": "R153",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "月租金": {
+            "id": "R154",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "停车费": {
+            "id": "R155",
+            "decision": "conditional",
+            "note": "来源按月收取停车费。确认租约也收取该项后，将名称、月金额写入其他周期费用JSON。"
+          },
+          "垃圾清运费": {
+            "id": "R156",
+            "decision": "conditional",
+            "note": "若等同合同固定卫生费，填卫生费。其他随租金收取的清运费写其他周期费用JSON。"
+          }
+        }
+      },
+      {
+        "name": "表计配置",
+        "target": "leases",
+        "location": "server.js#L431",
+        "columns": {
+          "租户名称": {
+            "id": "R157",
+            "decision": "direct",
+            "field": "tenantName",
+            "note": "取租户档案中的承租人姓名。遇到企业抬头时单独复核。"
+          },
+          "表计名称": {
+            "id": "R158",
+            "decision": "unmapped"
+          },
+          "表计类型(电表/水表)": {
+            "id": "R159",
+            "decision": "unmapped"
+          },
+          "单价（元/单位）": {
+            "id": "Q30",
+            "decision": "conditional",
+            "note": "按表计类型分别填水费单价或电费单价，核对计量单位和适用租约。"
+          }
+        }
+      },
+      {
+        "name": "抄表数据",
+        "target": "leases",
+        "location": "server.js#L437",
+        "columns": {
+          "租户名称": {
+            "id": "R160",
+            "decision": "direct",
+            "field": "tenantName",
+            "note": "取租户档案中的承租人姓名。遇到企业抬头时单独复核。"
+          },
+          "表计名称": {
+            "id": "R161",
+            "decision": "unmapped"
+          },
+          "抄表月份(YYYY-MM)": {
+            "id": "R162",
+            "decision": "unmapped"
+          },
+          "本期读数": {
+            "id": "R163",
+            "decision": "conditional",
+            "note": "按表计类型选水表或电表上期读数，取与交接界限一致的最后一次已计费读数。"
+          },
+          "抄表时间(YYYY-MM-DD HH:MM，可留空)": {
+            "id": "R164",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "beijing",
+    "split": "validation",
+    "url": "https://scjgj.beijing.gov.cn/bsfw/bmfw/sfwbbm/shxfl/fw/202303/t20230316_2937800.html",
+    "terms": "公开示范文本，仅记录字段标签。",
+    "tables": [
+      {
+        "name": "实际居住人信息表",
+        "target": "leases",
+        "location": "附件三",
+        "columns": {
+          "序号": {
+            "id": "R165",
+            "decision": "unmapped"
+          },
+          "姓名": {
+            "id": "Q13",
+            "decision": "conditional",
+            "note": "核对合同签约人。实际居住人与承租人为同一人时才填租客姓名。"
+          },
+          "证件类型": {
+            "id": "R166",
+            "decision": "unmapped"
+          },
+          "证件号码": {
+            "id": "R167",
+            "decision": "unmapped"
+          },
+          "联系电话": {
+            "id": "R168",
+            "decision": "conditional",
+            "note": "实际居住人也是签约承租人，且为其本人手机时，可填租客手机号。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lookhome",
+    "split": "test",
+    "url": "https://github.com/meagoco/lookhome/blob/1022ce495458188b02d239631977999a6d58a5f6/",
+    "terms": "MIT; Copyright (c) 2026 LookHome LookHome",
+    "tables": [
+      {
+        "name": "抄表模板",
+        "target": "leases",
+        "location": "server/routes/meterings.js#L37",
+        "columns": {
+          "项目": {
+            "id": "R169",
+            "decision": "conditional",
+            "note": "项目名称须经对照表唯一匹配目标公寓，再取公寓编号。"
+          },
+          "房间号": {
+            "id": "R170",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "水表上期": {
+            "id": "R171",
+            "decision": "direct",
+            "field": "waterBaseline",
+            "note": "选接管首期、同房同表的上期底数。"
+          },
+          "水表本期": {
+            "id": "Q04",
+            "decision": "conditional",
+            "note": "同房同表，且该读数为交接前最后一次已计费读数，才填水表上期读数。"
+          },
+          "电表上期": {
+            "id": "R172",
+            "decision": "direct",
+            "field": "powerBaseline",
+            "note": "选接管首期、同房同表的上期底数。"
+          },
+          "电表本期": {
+            "id": "Q05",
+            "decision": "conditional",
+            "note": "同房同表，且该读数为交接前最后一次已计费读数，才填电表上期读数。"
+          }
+        }
+      },
+      {
+        "name": "合同清单",
+        "target": "leases",
+        "location": "web/src/views/Contracts.vue#L19",
+        "columns": {
+          "租客": {
+            "id": "Q27",
+            "decision": "direct",
+            "field": "tenantName",
+            "note": "取合同清单展示的承租人姓名。"
+          },
+          "房源": {
+            "id": "R173",
+            "decision": "conditional",
+            "note": "拆出项目和房号，在对应公寓内核实唯一房间后填房间号。"
+          },
+          "租期": {
+            "id": "R174",
+            "decision": "conditional",
+            "note": "将起止日期拆开，分别填租约开始日期和租约结束日期。"
+          },
+          "月租金": {
+            "id": "R175",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "押金": {
+            "id": "R176",
+            "decision": "direct",
+            "field": "depositAmount"
+          },
+          "欠费": {
+            "id": "Q26",
+            "decision": "unmapped",
+            "note": "租约台账没有累计欠费字段。补录账单需要逐项应收和核销明细。"
+          },
+          "状态": {
+            "id": "R177",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "租客清单",
+        "target": "leases",
+        "location": "web/src/views/Tenants.vue#L18",
+        "columns": {
+          "姓名": {
+            "id": "R178",
+            "decision": "direct",
+            "field": "tenantName"
+          },
+          "手机号": {
+            "id": "R179",
+            "decision": "direct",
+            "field": "tenantPhone"
+          },
+          "身份证": {
+            "id": "R180",
+            "decision": "unmapped"
+          },
+          "验证状态": {
+            "id": "R181",
+            "decision": "unmapped"
+          },
+          "绑定房间": {
+            "id": "Q24",
+            "decision": "conditional",
+            "note": "拆出项目和房号并核对租约。未绑定或无法唯一定位时留空待核。"
+          }
+        }
+      },
+      {
+        "name": "合同编辑表单",
+        "target": "leases",
+        "location": "web/src/views/Contracts.vue#L46",
+        "columns": {
+          "租客": {
+            "id": "Q28",
+            "decision": "conditional",
+            "note": "展示值提取姓名并核对承租人。若取到租客 ID，先回查租客档案。"
+          },
+          "空置房间": {
+            "id": "Q25",
+            "decision": "conditional",
+            "note": "用房间 ID 回查项目和房号，再匹配目标房间。展示文本可拆分核对。"
+          },
+          "开始日期": {
+            "id": "R182",
+            "decision": "direct",
+            "field": "startDate"
+          },
+          "结束日期": {
+            "id": "R183",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "月租金(元)": {
+            "id": "R184",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "押金(元)": {
+            "id": "R185",
+            "decision": "direct",
+            "field": "depositAmount"
+          },
+          "收租日": {
+            "id": "Q18",
+            "decision": "direct",
+            "field": "paymentDay",
+            "note": "填每月约定付款的日号，取 1 至 31 的整数。"
+          },
+          "收租周期": {
+            "id": "R186",
+            "decision": "conditional",
+            "note": "来源“每月”或 monthly 统一为目标付款周期“月付”。"
+          },
+          "备注": {
+            "id": "R187",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "房间清单",
+        "target": "rooms",
+        "location": "web/src/views/Properties.vue#L23",
+        "columns": {
+          "项目": {
+            "id": "R188",
+            "decision": "conditional",
+            "note": "项目名称须经对照表唯一匹配目标公寓，再取公寓编号。"
+          },
+          "房号": {
+            "id": "R189",
+            "decision": "direct",
+            "field": "roomNo"
+          },
+          "户型": {
+            "id": "R190",
+            "decision": "unmapped",
+            "note": "来源允许填写主卧、次卧，无法据此确定整套房的室、厅、卫数量。"
+          },
+          "面积(㎡)": {
+            "id": "R191",
+            "decision": "unmapped"
+          },
+          "卫生间": {
+            "id": "Q19",
+            "decision": "conditional",
+            "note": "无可记 0。有仅代表至少一间，须核实实际间数再填卫生间数。"
+          },
+          "窗户": {
+            "id": "R192",
+            "decision": "unmapped"
+          },
+          "参考租金": {
+            "id": "R193",
+            "decision": "unmapped"
+          },
+          "押金": {
+            "id": "R194",
+            "decision": "unmapped"
+          },
+          "垃圾费/月": {
+            "id": "R195",
+            "decision": "unmapped"
+          },
+          "水/电单价": {
+            "id": "R196",
+            "decision": "unmapped"
+          },
+          "状态": {
+            "id": "Q20",
+            "decision": "conditional",
+            "note": "空置、已租可对应。配置中须核实是否待生效，关闭须核实是否已退出。"
+          },
+          "在租租客": {
+            "id": "R197",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "账单清单",
+        "target": "openingBills",
+        "location": "web/src/views/Bills.vue",
+        "columns": {
+          "周期": {
+            "id": "R198",
+            "decision": "conditional",
+            "note": "年月对应费用账期。按来源约定的账期日期补全为年、月、日。"
+          },
+          "类型": {
+            "id": "Q22",
+            "decision": "conditional",
+            "note": "押金应收对应费用类型“押金”。月度账单须按明细判断租金、水电等类别。"
+          },
+          "租客": {
+            "id": "R199",
+            "decision": "unmapped"
+          },
+          "房源": {
+            "id": "Q23",
+            "decision": "conditional",
+            "note": "拆出项目和房号，在对应公寓内唯一匹配后，填应收账单的房间号。"
+          },
+          "摘要": {
+            "id": "R200",
+            "decision": "unmapped"
+          },
+          "金额": {
+            "id": "Q01",
+            "decision": "conditional",
+            "note": "单项时取账单金额。多项按费用明细拆行，拆后合计须与原单一致。"
+          },
+          "已收": {
+            "id": "Q03",
+            "decision": "conditional",
+            "note": "仅一项且收款全归该项时可用整单已收。多项须按逐项核销流水分配。"
+          },
+          "状态": {
+            "id": "R201",
+            "decision": "unmapped"
+          },
+          "提醒": {
+            "id": "R202",
+            "decision": "unmapped"
+          }
+        }
+      },
+      {
+        "name": "账单费用明细",
+        "target": "openingBills",
+        "location": "web/src/views/Bills.vue",
+        "columns": {
+          "项目": {
+            "id": "R203",
+            "decision": "conditional",
+            "note": "此处项目指费用名称。按应收分类对照，将租金、水电等明细归入费用类型。"
+          },
+          "用量": {
+            "id": "R204",
+            "decision": "unmapped"
+          },
+          "单价": {
+            "id": "R205",
+            "decision": "unmapped"
+          },
+          "金额": {
+            "id": "Q02",
+            "decision": "direct",
+            "field": "amount",
+            "note": "取该费用行的金额。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "shenzhen",
+    "split": "test",
+    "url": "https://zjj.sz.gov.cn/attachment/1/1347/1347806/10813110.pdf",
+    "terms": "公开合同示范文本，仅记录字段标签。",
+    "tables": [
+      {
+        "name": "房屋明细表",
+        "target": "leases",
+        "location": "PDF 第16页，附件一；合并排版空格",
+        "columns": {
+          "序号": {
+            "id": "Q29",
+            "decision": "unmapped",
+            "note": "原表行序号，仅用于查找原行。"
+          },
+          "房屋位置": {
+            "id": "R206",
+            "decision": "conditional",
+            "note": "按房屋位置查房源台账。仅在对应公寓内唯一匹配出租单元时填房间号，否则留空待核。"
+          },
+          "户型": {
+            "id": "R207",
+            "decision": "unmapped"
+          },
+          "面积（㎡）": {
+            "id": "R208",
+            "decision": "unmapped"
+          },
+          "租金单价（元/平方米·月）": {
+            "id": "Q09",
+            "decision": "conditional",
+            "note": "优先取合同月租金额。仅在计租面积、单价和优惠规则明确时换算月租并核对。"
+          },
+          "月租金额（元/月）": {
+            "id": "R209",
+            "decision": "direct",
+            "field": "rentAmount"
+          },
+          "租赁保证金（元）": {
+            "id": "Q21",
+            "decision": "direct",
+            "field": "depositAmount",
+            "note": "填合同约定的房租保证金，实收余额另核。"
+          },
+          "合同起始日期": {
+            "id": "R210",
+            "decision": "direct",
+            "field": "startDate"
+          },
+          "合同结束日期": {
+            "id": "R211",
+            "decision": "direct",
+            "field": "endDate"
+          },
+          "入住人姓名": {
+            "id": "Q06",
+            "decision": "conditional",
+            "note": "与合同承租人核对一致时填租客姓名。单位承租时不可用入住人代填。"
+          },
+          "入住人证件号码": {
+            "id": "R212",
+            "decision": "unmapped"
+          },
+          "备注": {
+            "id": "R213",
+            "decision": "unmapped"
+          }
+        }
+      }
+    ]
+  }
+]
